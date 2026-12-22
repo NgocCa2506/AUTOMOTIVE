@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - ESP32 Manager</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .login-container {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 14px;
+        }
+        .role-selection {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .role-card {
+            padding: 20px;
+            border: 2px solid #e5e7eb;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: white;
+        }
+        .role-card:hover {
+            border-color: #667eea;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+        }
+        .role-card.selected {
+            border-color: #667eea;
+            background: #f3f4ff;
+        }
+        .role-icon {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+        .role-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .role-desc {
+            font-size: 13px;
+            color: #666;
+        }
+        .login-btn {
+            width: 100%;
+            padding: 15px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: background 0.3s;
+        }
+        .login-btn:hover {
+            background: #5568d3;
+        }
+        .login-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h1>🔐 ESP32 Manager</h1>
+        <p class="subtitle">Chọn vai trò của bạn để tiếp tục</p>
+
+        <div class="role-selection">
+            <div class="role-card" onclick="selectRole('admin')" id="admin-card">
+                <div class="role-icon">👨‍💼</div>
+                <div class="role-title">Quản lý (Admin)</div>
+                <div class="role-desc">Upload firmware, quản lý file SPIFFS</div>
+            </div>
+
+            <div class="role-card" onclick="selectRole('user')" id="user-card">
+                <div class="role-icon">👤</div>
+                <div class="role-title">Người dùng (User)</div>
+                <div class="role-desc">Xem danh sách file trong hệ thống</div>
+            </div>
+        </div>
+
+        <button class="login-btn" id="login-btn" disabled onclick="login()">Đăng nhập</button>
+    </div>
+
+    <script>
+        let selectedRole = null;
+
+        function selectRole(role) {
+            selectedRole = role;
+
+            // Remove selected class from all cards
+            document.querySelectorAll('.role-card').forEach(card => {
+                card.classList.remove('selected');
+            });
+
+            // Add selected class to clicked card
+            document.getElementById(role + '-card').classList.add('selected');
+
+            // Enable login button
+            document.getElementById('login-btn').disabled = false;
+        }
+
+        function login() {
+            if (!selectedRole) return;
+
+            // Save role to localStorage
+            localStorage.setItem('userRole', selectedRole);
+            localStorage.setItem('loginTime', new Date().toISOString());
+
+            // Redirect based on role
+            if (selectedRole === 'admin') {
+                window.location.href = 'admin.html';
+            } else {
+                window.location.href = 'user.html';
+            }
+        }
+
+        // Check if already logged in
+        window.onload = function() {
+            const existingRole = localStorage.getItem('userRole');
+            if (existingRole) {
+                if (existingRole === 'admin') {
+                    window.location.href = 'admin.html';
+                } else {
+                    window.location.href = 'user.html';
+                }
+            }
+        };
+    </script>
+</body>
+</html>

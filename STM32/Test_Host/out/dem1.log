@@ -1,0 +1,66 @@
+== PHASE 5 DTC TEST (host) ECU1 ==
+  [PASS] virgin DTC area formatted (page 0, seq 1)
+  [PASS] no DTC after first start
+-- 1. first failure, ESP32 answers
+  [PASS] 2 x PREFAILED -> not failed yet (debounce)
+  [PASS] 3rd PREFAILED -> FAILED, waiting for time, nothing in flash yet
+  [PASS] time request 0x6F0+n [01] sent once
+  [PASS] stored ONCE: occ 1, first = last = time from ESP32, freeze frame, status 0x2F
+  [PASS] exactly 1 flash record written
+  [PASS] testFailed + confirmed count 1 (LED 4 Hz, status frame)
+-- 2. second failure, ESP32 does not answer / not synchronised
+  [PASS] 3 x PREPASSED -> TF cleared, CDTC kept
+  [PASS] after 50 ms: still waiting (flash unchanged)
+  [PASS] after 100 ms: occ 2, first kept, last = FFFFFFFF (unknown)
+  [PASS] ESP32 answers 'not synchronised' -> FFFFFFFF
+  [PASS] still failed -> no new occurrence, no flash write
+-- 3. two events fail together -> one time request, both stored
+  [PASS] one time request for 2 events
+  [PASS] event 0 stored with time
+  [PASS] bus-off event stored with time
+-- 4. power cycle
+  [PASS] restored: occ 4, confirmed, TF cleared, TNCTOC set, first ts kept
+  [PASS] after restart: no active DTC, 2 confirmed
+-- 5. page swap (many occurrences)
+  [PASS] page swap happened (sequence increased)
+  [PASS] after swap + power cycle: occ 44, last ts correct, first ts kept
+  [PASS] other DTC survived the swap
+-- 6. power loss while writing a record
+  [PASS] torn record ignored (CRC) -> previous record
+  [PASS] next write after the torn slot works
+-- 7. power loss at every point of a page swap
+  [PASS] power loss injected inside the swap many times
+  [PASS] no DTC lost, occurrence never goes backwards
+  [PASS] Fee keeps working after interrupted swaps
+-- 8. UDS 0x19 / 0x14
+  [PASS] 19 01 08 -> 59 01 7F 01 00 02
+  [PASS] 19 01 01 (testFailed) -> 1
+  [PASS] 19 02 08 -> 2 DTC, first one testFailed + confirmed
+  [PASS] 19 04 DTC 01 -> snapshot 01, DID 0x0100, 12 B (multi-frame)
+  [PASS] 19 06 DTC FF -> occurrence, first ts, last ts
+  [PASS] 19 06 DTC 10 -> first ts only
+  [PASS] 19 04 unknown DTC -> NRC 31
+  [PASS] 19 03 (not supported) -> NRC 12
+  [PASS] 19 01 without mask -> NRC 13
+  [PASS] 14 other group -> NRC 31
+  [PASS] 14 FF FF FF -> 7F 14 78, then 54
+  [PASS] after clear: all events testNotCompleted (mask FF)
+  [PASS] after clear: 0 DTC with mask 2F
+  [PASS] after clear + power cycle: flash empty
+-- 9. limits
+  [PASS] occurrence saturates at 255
+  [PASS] saturated value persisted, Fee still OK after many swaps
+  [PASS] App: DTC area writable, App Header / Bootloader protected
+-- 10. UDS 0x23 ReadMemoryByAddress (phase 9: firmware backup)
+  [PASS] Default session -> NRC 7F (Extended only)
+  [PASS] Extended: 23 24 08004400 0100 -> 63 + 256 bytes = flash content (multi-frame)
+  [PASS] last byte of the application area readable
+  [PASS] range crossing into the DTC area -> NRC 31
+  [PASS] bootloader area -> NRC 31
+  [PASS] OTA Flag area -> NRC 31
+  [PASS] DTC area -> NRC 31
+  [PASS] RAM -> NRC 31
+  [PASS] 257 bytes -> NRC 31 (max 256)
+  [PASS] 0 bytes -> NRC 31
+  [PASS] other ALFID -> NRC 13
+DEM ECU1: 54 passed, 0 failed

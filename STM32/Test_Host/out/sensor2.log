@@ -1,0 +1,24 @@
+== SENSOR TEST (host) ECU2 ==
+-- INA219 driver
+  [PASS] init: config 0x399F, calibration 4096
+  [PASS] 11400 mV, 123 mA (raw 1234 x 0.1), 620 mW (raw 310 x 2)
+  [PASS] negative current -50 mA
+  [PASS] INA219 brown-out (calibration lost) -> not ready
+  [PASS] no device (NACK) -> init fails
+-- SWC + RTE + Com frames
+  [PASS] 0x120 sent every 100 ms
+  [PASS] 0x120: 11400 mV | 123 mA | 620 mW | valid 1
+  [PASS] 0x121 never sent on MCU2
+  [PASS] 0x12F: IR 0xFF (no IR), no DTC, version 1.4.2, faults 0
+-- sensor DTCs
+  [PASS] INA219 unplugged -> valid 0, fault bit 0, DTC 0x921013
+  [PASS] re-plugged -> re-init within 1 s, DTC passed
+  [PASS] 600 mA -> over-current DTC 0x922019
+  [PASS] -600 mA (reverse) -> still over-current
+  [PASS] 470 mA (hysteresis 450..500) -> still failed
+  [PASS] 100 mA -> passed
+  [PASS] 9.0 V (3S, 3.0 V/cell) -> under-voltage DTC 0x923016
+  [PASS] 9.8 V (hysteresis 9.6..9.9) -> still failed
+  [PASS] 11.4 V -> passed
+  [PASS] DID 0x0201 = same data as CAN
+SENSOR ECU2: 19 passed, 0 failed

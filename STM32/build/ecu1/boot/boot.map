@@ -1,0 +1,1210 @@
+
+Discarded input sections
+
+ .group         0x0000000000000000        0xc build/ecu1/boot/Common/Lib.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Common/Lib.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Common/Lib.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Common/Lib.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Common/Lib.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Common/Lib.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Common/Lib.o
+ .text.Lib_MemCompare
+                0x0000000000000000       0x1c build/ecu1/boot/Common/Lib.o
+ .text.memcpy   0x0000000000000000        0xc build/ecu1/boot/Common/Lib.o
+ .text.memset   0x0000000000000000        0xe build/ecu1/boot/Common/Lib.o
+ .text.memmove  0x0000000000000000       0x2e build/ecu1/boot/Common/Lib.o
+ .text.memcmp   0x0000000000000000        0x4 build/ecu1/boot/Common/Lib.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Startup/startup_stm32f103.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Startup/startup_stm32f103.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Startup/startup_stm32f103.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Startup/startup_stm32f103.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Startup/startup_stm32f103.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Startup/startup_stm32f103.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Startup/startup_stm32f103.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Mcu.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Mcu.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Mcu.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Mcu.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Mcu.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Mcu.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Mcu.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/MCAL/Mcu.o
+ .text.Mcu_GetApb2Freq
+                0x0000000000000000        0xc build/ecu1/boot/MCAL/Mcu.o
+ .text.Mcu_IsHseUsed
+                0x0000000000000000        0xc build/ecu1/boot/MCAL/Mcu.o
+ .text.Mcu_GetResetReason
+                0x0000000000000000        0xc build/ecu1/boot/MCAL/Mcu.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/MCAL/Mcu.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/MCAL/Mcu.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/MCAL/Mcu.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/MCAL/Mcu.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Port.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Port.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Port.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Port.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Port.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Port.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Port.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Port.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Port.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Port.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Port.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/MCAL/Port.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/MCAL/Port.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/MCAL/Port.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/MCAL/Port.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/MCAL/Port.o
+ .debug_macro   0x0000000000000000      0x33a build/ecu1/boot/MCAL/Port.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Dio.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Dio.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Dio.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Dio.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Dio.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Dio.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Dio.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Dio.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Dio.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Dio.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/MCAL/Dio.o
+ .text.Dio_ReadChannel
+                0x0000000000000000       0x24 build/ecu1/boot/MCAL/Dio.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/MCAL/Dio.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/MCAL/Dio.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/MCAL/Dio.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/MCAL/Dio.o
+ .debug_macro   0x0000000000000000       0x64 build/ecu1/boot/MCAL/Dio.o
+ .debug_macro   0x0000000000000000       0x1c build/ecu1/boot/MCAL/Dio.o
+ .debug_macro   0x0000000000000000      0x33a build/ecu1/boot/MCAL/Dio.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Gpt.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Gpt.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Gpt.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Gpt.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Gpt.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Gpt.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Gpt.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/MCAL/Gpt.o
+ .text.Gpt_DelayMs
+                0x0000000000000000       0x14 build/ecu1/boot/MCAL/Gpt.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/MCAL/Gpt.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/MCAL/Gpt.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/MCAL/Gpt.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/MCAL/Gpt.o
+ .debug_macro   0x0000000000000000      0x33a build/ecu1/boot/MCAL/Gpt.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Wdg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Wdg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Wdg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Wdg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Wdg.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Wdg.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Wdg.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/MCAL/Wdg.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/MCAL/Wdg.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/MCAL/Wdg.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/MCAL/Wdg.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/MCAL/Wdg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Can.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Can.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Can.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Can.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Can.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Can.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Can.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/MCAL/Can.o
+ .text.Can_IsBusOff
+                0x0000000000000000       0x10 build/ecu1/boot/MCAL/Can.o
+ .text.Can_GetRxOverrunCount
+                0x0000000000000000        0xc build/ecu1/boot/MCAL/Can.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/MCAL/Can.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/MCAL/Can.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/MCAL/Can.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/MCAL/Can.o
+ .debug_macro   0x0000000000000000      0x33a build/ecu1/boot/MCAL/Can.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/ECUAL/CanIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/ECUAL/CanIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/ECUAL/CanIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/ECUAL/CanIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/ECUAL/CanIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/ECUAL/CanIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/ECUAL/CanIf.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/ECUAL/CanIf.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/ECUAL/CanIf.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/ECUAL/CanIf.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/ECUAL/CanIf.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/ECUAL/CanIf.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/ECUAL/CanIf.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/ECUAL/CanIf.o
+ .debug_macro   0x0000000000000000       0x64 build/ecu1/boot/ECUAL/CanIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Port_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Port_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Port_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Port_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Port_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Port_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Port_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Port_Cfg.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Config/Port_Cfg.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Config/Port_Cfg.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Config/Port_Cfg.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Config/Port_Cfg.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Config/Port_Cfg.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Config/Port_Cfg.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Config/Port_Cfg.o
+ .debug_macro   0x0000000000000000       0x22 build/ecu1/boot/Config/Port_Cfg.o
+ .debug_macro   0x0000000000000000       0x64 build/ecu1/boot/Config/Port_Cfg.o
+ .debug_macro   0x0000000000000000       0x1c build/ecu1/boot/Config/Port_Cfg.o
+ .debug_macro   0x0000000000000000       0x34 build/ecu1/boot/Config/Port_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/CanIf_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/CanIf_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/CanIf_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/CanIf_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/CanIf_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/CanIf_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/CanIf_Cfg.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Config/CanIf_Cfg.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Config/CanIf_Cfg.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_macro   0x0000000000000000       0x64 build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_macro   0x0000000000000000       0x40 build/ecu1/boot/Config/CanIf_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Fls.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Fls.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Fls.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Fls.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Fls.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/MCAL/Fls.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Fls.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/MCAL/Fls.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/MCAL/Fls.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/MCAL/Fls.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/MCAL/Fls.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/MCAL/Fls.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/MCAL/Fls.o
+ .debug_macro   0x0000000000000000      0x33a build/ecu1/boot/MCAL/Fls.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Fls_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Fls_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Fls_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Fls_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Fls_Cfg.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Config/Fls_Cfg.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Config/Fls_Cfg.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Config/Fls_Cfg.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Config/Fls_Cfg.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Config/Fls_Cfg.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Config/Fls_Cfg.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Config/Fls_Cfg.o
+ .debug_macro   0x0000000000000000       0x76 build/ecu1/boot/Config/Fls_Cfg.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/CanTp.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/CanTp.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/CanTp.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/CanTp.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/CanTp.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/CanTp.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/CanTp.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Services/CanTp.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Services/CanTp.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Services/CanTp.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Services/CanTp.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Services/CanTp.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Services/CanTp.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Services/CanTp.o
+ .debug_macro   0x0000000000000000       0x64 build/ecu1/boot/Services/CanTp.o
+ .debug_macro   0x0000000000000000       0x40 build/ecu1/boot/Services/CanTp.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/PduR.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/PduR.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/PduR.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/PduR.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/PduR.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/PduR.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/PduR.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Services/PduR.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Services/PduR.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Services/PduR.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Services/PduR.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Services/PduR.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Services/PduR.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Services/PduR.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Services/PduR.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/Dcm.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Services/Dcm.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Services/Dcm.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Services/Dcm.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Services/Dcm.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Services/Dcm.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Services/Dcm.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Services/Dcm.o
+ .debug_macro   0x0000000000000000       0x10 build/ecu1/boot/Services/Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/Crc.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/Crc.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/Crc.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/Crc.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Services/Crc.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Services/Crc.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Services/Crc.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Services/Crc.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Services/Crc.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Services/Crc.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Services/Crc.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/BootIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/BootIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/BootIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/BootIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/BootIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Services/BootIf.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Services/BootIf.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Services/BootIf.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Services/BootIf.o
+ .text.BootIf_SetProgRequest
+                0x0000000000000000       0x78 build/ecu1/boot/Services/BootIf.o
+ .text.BootIf_ReadBootVersion
+                0x0000000000000000       0x44 build/ecu1/boot/Services/BootIf.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Services/BootIf.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Services/BootIf.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Services/BootIf.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Services/BootIf.o
+ .debug_macro   0x0000000000000000       0x76 build/ecu1/boot/Services/BootIf.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .debug_macro   0x0000000000000000       0xb8 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Main.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Main.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Main.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000000000       0x64 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000000000       0x22 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000000000       0x1c build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000000000       0x34 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000000000       0xbe build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000000000       0x22 build/ecu1/boot/Bootloader/Boot_Main.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_macro   0x0000000000000000       0x76 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_macro   0x0000000000000000       0x64 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_macro   0x0000000000000000      0x33a build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_macro   0x0000000000000000       0xb8 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_macro   0x0000000000000000       0x34 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_macro   0x0000000000000000       0x76 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_macro   0x0000000000000000       0x64 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Info.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Info.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Info.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Info.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Info.o
+ .group         0x0000000000000000        0xc build/ecu1/boot/Bootloader/Boot_Info.o
+ .text          0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Info.o
+ .data          0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Info.o
+ .bss           0x0000000000000000        0x0 build/ecu1/boot/Bootloader/Boot_Info.o
+ .debug_macro   0x0000000000000000      0xa78 build/ecu1/boot/Bootloader/Boot_Info.o
+ .debug_macro   0x0000000000000000      0x34e build/ecu1/boot/Bootloader/Boot_Info.o
+ .debug_macro   0x0000000000000000      0x16d build/ecu1/boot/Bootloader/Boot_Info.o
+ .debug_macro   0x0000000000000000       0x3a build/ecu1/boot/Bootloader/Boot_Info.o
+ .debug_macro   0x0000000000000000       0x2e build/ecu1/boot/Bootloader/Boot_Info.o
+ .debug_macro   0x0000000000000000       0x64 build/ecu1/boot/Bootloader/Boot_Info.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x0000000008000000 0x0000000000003ff0 xr
+BOOTINFO         0x0000000008003ff0 0x0000000000000010 r
+RAM              0x0000000020000000 0x0000000000005000 xrw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD build/ecu1/boot/Common/Lib.o
+LOAD build/ecu1/boot/Startup/startup_stm32f103.o
+LOAD build/ecu1/boot/MCAL/Mcu.o
+LOAD build/ecu1/boot/MCAL/Port.o
+LOAD build/ecu1/boot/MCAL/Dio.o
+LOAD build/ecu1/boot/MCAL/Gpt.o
+LOAD build/ecu1/boot/MCAL/Wdg.o
+LOAD build/ecu1/boot/MCAL/Can.o
+LOAD build/ecu1/boot/ECUAL/CanIf.o
+LOAD build/ecu1/boot/Config/Port_Cfg.o
+LOAD build/ecu1/boot/Config/CanIf_Cfg.o
+LOAD build/ecu1/boot/MCAL/Fls.o
+LOAD build/ecu1/boot/Config/Fls_Cfg.o
+LOAD build/ecu1/boot/Services/CanTp.o
+LOAD build/ecu1/boot/Services/PduR.o
+LOAD build/ecu1/boot/Services/Dcm.o
+LOAD build/ecu1/boot/Services/Crc.o
+LOAD build/ecu1/boot/Services/BootIf.o
+LOAD build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+LOAD build/ecu1/boot/Bootloader/Boot_Main.o
+LOAD build/ecu1/boot/Bootloader/Boot_Ctrl.o
+LOAD build/ecu1/boot/Bootloader/Boot_Dcm.o
+LOAD build/ecu1/boot/Bootloader/Boot_Info.o
+LOAD /usr/lib/gcc/arm-none-eabi/10.3.1/thumb/v7-m/nofp/libgcc.a
+                0x0000000020005000                _estack = (ORIGIN (RAM) + LENGTH (RAM))
+                0x0000000000000800                _Min_Stack_Size = 0x800
+
+.isr_vector     0x0000000008000000       0xec
+                0x0000000008000000                . = ALIGN (0x4)
+ *(.isr_vector)
+ .isr_vector    0x0000000008000000       0xec build/ecu1/boot/Startup/startup_stm32f103.o
+                0x0000000008000000                Vector_Table
+                0x00000000080000ec                . = ALIGN (0x4)
+
+.text           0x00000000080000ec     0x1b3c
+                0x00000000080000ec                . = ALIGN (0x4)
+ *(.text*)
+ .text.Lib_MemCopy
+                0x00000000080000ec       0x14 build/ecu1/boot/Common/Lib.o
+                0x00000000080000ec                Lib_MemCopy
+ .text.Lib_MemSet
+                0x0000000008000100        0xe build/ecu1/boot/Common/Lib.o
+                0x0000000008000100                Lib_MemSet
+ .text.Default_Handler
+                0x000000000800010e        0x2 build/ecu1/boot/Startup/startup_stm32f103.o
+                0x000000000800010e                DebugMon_Handler
+                0x000000000800010e                HardFault_Handler
+                0x000000000800010e                PendSV_Handler
+                0x000000000800010e                NMI_Handler
+                0x000000000800010e                UsageFault_Handler
+                0x000000000800010e                CAN1_RX1_IRQHandler
+                0x000000000800010e                Default_Handler
+                0x000000000800010e                MemManage_Handler
+                0x000000000800010e                SVC_Handler
+                0x000000000800010e                CAN1_SCE_IRQHandler
+                0x000000000800010e                BusFault_Handler
+ .text.Reset_Handler
+                0x0000000008000110       0x40 build/ecu1/boot/Startup/startup_stm32f103.o
+                0x0000000008000110                Reset_Handler
+ .text.Mcu_Init
+                0x0000000008000150      0x148 build/ecu1/boot/MCAL/Mcu.o
+                0x0000000008000150                Mcu_Init
+ .text.Mcu_GetSysClk
+                0x0000000008000298        0xc build/ecu1/boot/MCAL/Mcu.o
+                0x0000000008000298                Mcu_GetSysClk
+ .text.Mcu_GetApb1Freq
+                0x00000000080002a4        0xc build/ecu1/boot/MCAL/Mcu.o
+                0x00000000080002a4                Mcu_GetApb1Freq
+ .text.Mcu_PerformReset
+                0x00000000080002b0       0x20 build/ecu1/boot/MCAL/Mcu.o
+                0x00000000080002b0                Mcu_PerformReset
+ .text.Port_SetPinMode
+                0x00000000080002d0       0x34 build/ecu1/boot/MCAL/Port.o
+                0x00000000080002d0                Port_SetPinMode
+ .text.Port_Init
+                0x0000000008000304       0x54 build/ecu1/boot/MCAL/Port.o
+                0x0000000008000304                Port_Init
+ .text.Dio_WriteChannel
+                0x0000000008000358       0x20 build/ecu1/boot/MCAL/Dio.o
+                0x0000000008000358                Dio_WriteChannel
+ .text.Dio_FlipChannel
+                0x0000000008000378       0x2c build/ecu1/boot/MCAL/Dio.o
+                0x0000000008000378                Dio_FlipChannel
+ .text.SysTick_Handler
+                0x00000000080003a4       0x10 build/ecu1/boot/MCAL/Gpt.o
+                0x00000000080003a4                SysTick_Handler
+ .text.Gpt_Init
+                0x00000000080003b4       0x30 build/ecu1/boot/MCAL/Gpt.o
+                0x00000000080003b4                Gpt_Init
+ .text.Gpt_DeInit
+                0x00000000080003e4       0x12 build/ecu1/boot/MCAL/Gpt.o
+                0x00000000080003e4                Gpt_DeInit
+ *fill*         0x00000000080003f6        0x2 
+ .text.Gpt_GetTickMs
+                0x00000000080003f8        0xc build/ecu1/boot/MCAL/Gpt.o
+                0x00000000080003f8                Gpt_GetTickMs
+ .text.Wdg_Init
+                0x0000000008000404       0x24 build/ecu1/boot/MCAL/Wdg.o
+                0x0000000008000404                Wdg_Init
+ .text.Wdg_Trigger
+                0x0000000008000428       0x10 build/ecu1/boot/MCAL/Wdg.o
+                0x0000000008000428                Wdg_Trigger
+ .text.USB_LP_CAN1_RX0_IRQHandler
+                0x0000000008000438       0xec build/ecu1/boot/MCAL/Can.o
+                0x0000000008000438                USB_LP_CAN1_RX0_IRQHandler
+ .text.Can_Init
+                0x0000000008000524      0x194 build/ecu1/boot/MCAL/Can.o
+                0x0000000008000524                Can_Init
+ .text.Can_DeInit
+                0x00000000080006b8       0x3c build/ecu1/boot/MCAL/Can.o
+                0x00000000080006b8                Can_DeInit
+ .text.Can_Write
+                0x00000000080006f4       0x78 build/ecu1/boot/MCAL/Can.o
+                0x00000000080006f4                Can_Write
+ .text.Can_MainFunction_Write
+                0x000000000800076c       0x5c build/ecu1/boot/MCAL/Can.o
+                0x000000000800076c                Can_MainFunction_Write
+ .text.Can_MainFunction_Read
+                0x00000000080007c8       0x40 build/ecu1/boot/MCAL/Can.o
+                0x00000000080007c8                Can_MainFunction_Read
+ .text.CanIf_Init
+                0x0000000008000808       0x3c build/ecu1/boot/ECUAL/CanIf.o
+                0x0000000008000808                CanIf_Init
+ .text.CanIf_Transmit
+                0x0000000008000844       0x54 build/ecu1/boot/ECUAL/CanIf.o
+                0x0000000008000844                CanIf_Transmit
+ .text.CanIf_RxIndication
+                0x0000000008000898       0x40 build/ecu1/boot/ECUAL/CanIf.o
+                0x0000000008000898                CanIf_RxIndication
+ .text.CanIf_TxConfirmation
+                0x00000000080008d8       0x24 build/ecu1/boot/ECUAL/CanIf.o
+                0x00000000080008d8                CanIf_TxConfirmation
+ .text.Fls_Unlock
+                0x00000000080008fc       0x1c build/ecu1/boot/MCAL/Fls.o
+ .text.Fls_WaitReady
+                0x0000000008000918       0x20 build/ecu1/boot/MCAL/Fls.o
+ .text.Fls_IsAllowed
+                0x0000000008000938       0x48 build/ecu1/boot/MCAL/Fls.o
+                0x0000000008000938                Fls_IsAllowed
+ .text.Fls_Init
+                0x0000000008000980       0x18 build/ecu1/boot/MCAL/Fls.o
+                0x0000000008000980                Fls_Init
+ .text.Fls_Write
+                0x0000000008000998       0xb4 build/ecu1/boot/MCAL/Fls.o
+                0x0000000008000998                Fls_Write
+ .text.Fls_Read
+                0x0000000008000a4c       0x28 build/ecu1/boot/MCAL/Fls.o
+                0x0000000008000a4c                Fls_Read
+ .text.Fls_IsBlank
+                0x0000000008000a74       0x1a build/ecu1/boot/MCAL/Fls.o
+                0x0000000008000a74                Fls_IsBlank
+ *fill*         0x0000000008000a8e        0x2 
+ .text.Fls_Erase
+                0x0000000008000a90       0x74 build/ecu1/boot/MCAL/Fls.o
+                0x0000000008000a90                Fls_Erase
+ .text.CanTp_SendRaw
+                0x0000000008000b04       0x44 build/ecu1/boot/Services/CanTp.o
+ .text.CanTp_SendData
+                0x0000000008000b48       0x2c build/ecu1/boot/Services/CanTp.o
+ .text.CanTp_SendFc
+                0x0000000008000b74       0x38 build/ecu1/boot/Services/CanTp.o
+ .text.CanTp_TxFinish
+                0x0000000008000bac       0x18 build/ecu1/boot/Services/CanTp.o
+ .text.CanTp_Init
+                0x0000000008000bc4       0x3c build/ecu1/boot/Services/CanTp.o
+                0x0000000008000bc4                CanTp_Init
+ .text.CanTp_Transmit
+                0x0000000008000c00       0x74 build/ecu1/boot/Services/CanTp.o
+                0x0000000008000c00                CanTp_Transmit
+ .text.CanTp_RxIndication
+                0x0000000008000c74      0x170 build/ecu1/boot/Services/CanTp.o
+                0x0000000008000c74                CanTp_RxIndication
+ .text.CanTp_TxConfirmation
+                0x0000000008000de4       0x4c build/ecu1/boot/Services/CanTp.o
+                0x0000000008000de4                CanTp_TxConfirmation
+ .text.CanTp_MainFunction
+                0x0000000008000e30      0x108 build/ecu1/boot/Services/CanTp.o
+                0x0000000008000e30                CanTp_MainFunction
+ .text.PduR_CanTpRxIndication
+                0x0000000008000f38        0xa build/ecu1/boot/Services/PduR.o
+                0x0000000008000f38                PduR_CanTpRxIndication
+ .text.PduR_CanTpTxConfirmation
+                0x0000000008000f42        0x6 build/ecu1/boot/Services/PduR.o
+                0x0000000008000f42                PduR_CanTpTxConfirmation
+ .text.PduR_DcmTransmit
+                0x0000000008000f48        0x6 build/ecu1/boot/Services/PduR.o
+                0x0000000008000f48                PduR_DcmTransmit
+ *fill*         0x0000000008000f4e        0x2 
+ .text.Dcm_FinishWithoutResponse
+                0x0000000008000f50       0x3c build/ecu1/boot/Services/Dcm.o
+ .text.Dcm_HandleResult
+                0x0000000008000f8c       0xe8 build/ecu1/boot/Services/Dcm.o
+ .text.Dcm_Init
+                0x0000000008001074       0x34 build/ecu1/boot/Services/Dcm.o
+                0x0000000008001074                Dcm_Init
+ .text.Dcm_GetActiveSession
+                0x00000000080010a8        0xc build/ecu1/boot/Services/Dcm.o
+                0x00000000080010a8                Dcm_GetActiveSession
+ .text.Dcm_RequestResetAfterResponse
+                0x00000000080010b4        0xc build/ecu1/boot/Services/Dcm.o
+                0x00000000080010b4                Dcm_RequestResetAfterResponse
+ .text.Dcm_RxIndication
+                0x00000000080010c0       0x68 build/ecu1/boot/Services/Dcm.o
+                0x00000000080010c0                Dcm_RxIndication
+ .text.Dcm_TxConfirmation
+                0x0000000008001128       0x1c build/ecu1/boot/Services/Dcm.o
+                0x0000000008001128                Dcm_TxConfirmation
+ .text.Dcm_MainFunction
+                0x0000000008001144      0x1cc build/ecu1/boot/Services/Dcm.o
+                0x0000000008001144                Dcm_MainFunction
+ .text.Dcm_SvcSessionControl
+                0x0000000008001310       0x50 build/ecu1/boot/Services/Dcm.o
+                0x0000000008001310                Dcm_SvcSessionControl
+ .text.Dcm_SvcEcuReset
+                0x0000000008001360       0x34 build/ecu1/boot/Services/Dcm.o
+                0x0000000008001360                Dcm_SvcEcuReset
+ .text.Dcm_SvcTesterPresent
+                0x0000000008001394       0x22 build/ecu1/boot/Services/Dcm.o
+                0x0000000008001394                Dcm_SvcTesterPresent
+ *fill*         0x00000000080013b6        0x2 
+ .text.Dcm_SvcReadDid
+                0x00000000080013b8       0xac build/ecu1/boot/Services/Dcm.o
+                0x00000000080013b8                Dcm_SvcReadDid
+ .text.Crc_CalculateCRC32
+                0x0000000008001464       0x3c build/ecu1/boot/Services/Crc.o
+                0x0000000008001464                Crc_CalculateCRC32
+ .text.BootIf_ValidateHeader
+                0x00000000080014a0       0x58 build/ecu1/boot/Services/BootIf.o
+                0x00000000080014a0                BootIf_ValidateHeader
+ .text.BootIf_CheckImage
+                0x00000000080014f8       0x88 build/ecu1/boot/Services/BootIf.o
+                0x00000000080014f8                BootIf_CheckImage
+ .text.BootIf_ReadHeader
+                0x0000000008001580       0x40 build/ecu1/boot/Services/BootIf.o
+                0x0000000008001580                BootIf_ReadHeader
+ .text.BootIf_CheckApp
+                0x00000000080015c0       0x28 build/ecu1/boot/Services/BootIf.o
+                0x00000000080015c0                BootIf_CheckApp
+ .text.BootIf_IsProgRequested
+                0x00000000080015e8       0x54 build/ecu1/boot/Services/BootIf.o
+                0x00000000080015e8                BootIf_IsProgRequested
+ .text.BootIf_ClearProgRequest
+                0x000000000800163c       0x28 build/ecu1/boot/Services/BootIf.o
+                0x000000000800163c                BootIf_ClearProgRequest
+ .text.BootIf_ReadAppVersion
+                0x0000000008001664       0x2a build/ecu1/boot/Services/BootIf.o
+                0x0000000008001664                BootIf_ReadAppVersion
+ *fill*         0x000000000800168e        0x2 
+ .text.startup.main
+                0x0000000008001690       0xc0 build/ecu1/boot/Bootloader/Boot_Main.o
+                0x0000000008001690                main
+ .text.Boot_Decide
+                0x0000000008001750       0x1a build/ecu1/boot/Bootloader/Boot_Ctrl.o
+                0x0000000008001750                Boot_Decide
+ .text.Boot_WindowHold
+                0x000000000800176a        0x8 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+                0x000000000800176a                Boot_WindowHold
+ .text.Boot_ReleaseToApp
+                0x0000000008001772       0x16 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+                0x0000000008001772                Boot_ReleaseToApp
+ .text.Boot_JumpToApp
+                0x0000000008001788       0x58 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+                0x0000000008001788                Boot_JumpToApp
+ .text.Boot_Dcm_Init
+                0x00000000080017e0       0x10 build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x00000000080017e0                Boot_Dcm_Init
+ .text.DcmCallout_SessionChange
+                0x00000000080017f0       0x1c build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x00000000080017f0                DcmCallout_SessionChange
+ .text.DcmCallout_S3Timeout
+                0x000000000800180c       0x18 build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x000000000800180c                DcmCallout_S3Timeout
+ .text.DcmCallout_PerformReset
+                0x0000000008001824        0x4 build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x0000000008001824                DcmCallout_PerformReset
+ .text.Boot_SvcRoutineControl
+                0x0000000008001828      0x128 build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x0000000008001828                Boot_SvcRoutineControl
+ .text.Boot_SvcRequestDownload
+                0x0000000008001950       0x8c build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x0000000008001950                Boot_SvcRequestDownload
+ .text.Boot_SvcTransferData
+                0x00000000080019dc       0xc4 build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x00000000080019dc                Boot_SvcTransferData
+ .text.Boot_SvcRequestTransferExit
+                0x0000000008001aa0       0x30 build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x0000000008001aa0                Boot_SvcRequestTransferExit
+ .text.Boot_ReadDid_F180
+                0x0000000008001ad0        0xe build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x0000000008001ad0                Boot_ReadDid_F180
+ .text.Boot_ReadDid_F186
+                0x0000000008001ade        0xe build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x0000000008001ade                Boot_ReadDid_F186
+ .text.Boot_ReadDid_F189
+                0x0000000008001aec        0xa build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x0000000008001aec                Boot_ReadDid_F189
+ .text.Boot_ReadDid_F1A0
+                0x0000000008001af6        0xa build/ecu1/boot/Bootloader/Boot_Dcm.o
+                0x0000000008001af6                Boot_ReadDid_F1A0
+ *(.rodata*)
+ .rodata.ports.0
+                0x0000000008001b00        0xc build/ecu1/boot/MCAL/Port.o
+ .rodata.ports.0
+                0x0000000008001b0c        0xc build/ecu1/boot/MCAL/Dio.o
+ .rodata.rqcp.1
+                0x0000000008001b18        0xc build/ecu1/boot/MCAL/Can.o
+ .rodata.tmeMask.2
+                0x0000000008001b24        0xc build/ecu1/boot/MCAL/Can.o
+ .rodata.txok.0
+                0x0000000008001b30        0xc build/ecu1/boot/MCAL/Can.o
+ .rodata.Port_Config
+                0x0000000008001b3c        0x8 build/ecu1/boot/Config/Port_Cfg.o
+                0x0000000008001b3c                Port_Config
+ .rodata.Port_Pins
+                0x0000000008001b44       0x12 build/ecu1/boot/Config/Port_Cfg.o
+ .rodata.CanIf_NumRxPdus
+                0x0000000008001b56        0x1 build/ecu1/boot/Config/CanIf_Cfg.o
+                0x0000000008001b56                CanIf_NumRxPdus
+ .rodata.CanIf_NumTxPdus
+                0x0000000008001b57        0x1 build/ecu1/boot/Config/CanIf_Cfg.o
+                0x0000000008001b57                CanIf_NumTxPdus
+ .rodata.CanIf_RxPduCfg
+                0x0000000008001b58       0x10 build/ecu1/boot/Config/CanIf_Cfg.o
+                0x0000000008001b58                CanIf_RxPduCfg
+ .rodata.CanIf_TxPduCfg
+                0x0000000008001b68        0x8 build/ecu1/boot/Config/CanIf_Cfg.o
+                0x0000000008001b68                CanIf_TxPduCfg
+ .rodata.Fls_NumWindows
+                0x0000000008001b70        0x1 build/ecu1/boot/Config/Fls_Cfg.o
+                0x0000000008001b70                Fls_NumWindows
+ *fill*         0x0000000008001b71        0x3 
+ .rodata.Fls_Windows
+                0x0000000008001b74       0x10 build/ecu1/boot/Config/Fls_Cfg.o
+                0x0000000008001b74                Fls_Windows
+ .rodata.Crc_Nibble
+                0x0000000008001b84       0x40 build/ecu1/boot/Services/Crc.o
+ .rodata.Dcm_DidCfg
+                0x0000000008001bc4       0x20 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+                0x0000000008001bc4                Dcm_DidCfg
+ .rodata.Dcm_NumDids
+                0x0000000008001be4        0x1 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+                0x0000000008001be4                Dcm_NumDids
+ .rodata.Dcm_NumServices
+                0x0000000008001be5        0x1 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+                0x0000000008001be5                Dcm_NumServices
+ *fill*         0x0000000008001be6        0x2 
+ .rodata.Dcm_ServiceCfg
+                0x0000000008001be8       0x40 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+                0x0000000008001be8                Dcm_ServiceCfg
+                0x0000000008001c28                . = ALIGN (0x4)
+
+.glue_7         0x0000000008001c28        0x0
+ .glue_7        0x0000000008001c28        0x0 linker stubs
+
+.glue_7t        0x0000000008001c28        0x0
+ .glue_7t       0x0000000008001c28        0x0 linker stubs
+
+.vfp11_veneer   0x0000000008001c28        0x0
+ .vfp11_veneer  0x0000000008001c28        0x0 linker stubs
+
+.v4_bx          0x0000000008001c28        0x0
+ .v4_bx         0x0000000008001c28        0x0 linker stubs
+
+.iplt           0x0000000008001c28        0x0
+ .iplt          0x0000000008001c28        0x0 build/ecu1/boot/Startup/startup_stm32f103.o
+
+.ARM.exidx
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+                0x0000000008001c28                _sidata = LOADADDR (.data)
+
+.data           0x0000000020000000        0x8 load address 0x0000000008001c28
+                0x0000000020000000                . = ALIGN (0x4)
+                0x0000000020000000                _sdata = .
+ *(.data*)
+ .data.mcu_resetReason
+                0x0000000020000000        0x1 build/ecu1/boot/MCAL/Mcu.o
+ *fill*         0x0000000020000001        0x3 
+ .data.mcu_sysClk
+                0x0000000020000004        0x4 build/ecu1/boot/MCAL/Mcu.o
+                0x0000000020000008                . = ALIGN (0x4)
+                0x0000000020000008                _edata = .
+
+.igot.plt       0x0000000020000008        0x0 load address 0x0000000008001c30
+ .igot.plt      0x0000000020000008        0x0 build/ecu1/boot/Startup/startup_stm32f103.o
+
+.boot_info      0x0000000008003ff0       0x10
+ *(.boot_info)
+ .boot_info     0x0000000008003ff0       0x10 build/ecu1/boot/Bootloader/Boot_Info.o
+                0x0000000008003ff0                Boot_Info
+
+.rel.dyn        0x0000000008004000        0x0
+ .rel.iplt      0x0000000008004000        0x0 build/ecu1/boot/Startup/startup_stm32f103.o
+
+.bss            0x0000000020000008      0x880
+                0x0000000020000008                . = ALIGN (0x4)
+                0x0000000020000008                _sbss = .
+ *(.bss*)
+ .bss.mcu_hseUsed
+                0x0000000020000008        0x1 build/ecu1/boot/MCAL/Mcu.o
+ *fill*         0x0000000020000009        0x3 
+ .bss.gpt_tickMs
+                0x000000002000000c        0x4 build/ecu1/boot/MCAL/Gpt.o
+ .bss.can_initialized
+                0x0000000020000010        0x1 build/ecu1/boot/MCAL/Can.o
+ .bss.can_rxHead
+                0x0000000020000011        0x1 build/ecu1/boot/MCAL/Can.o
+ *fill*         0x0000000020000012        0x2 
+ .bss.can_rxOverrun
+                0x0000000020000014        0x4 build/ecu1/boot/MCAL/Can.o
+ .bss.can_rxRing
+                0x0000000020000018       0xc0 build/ecu1/boot/MCAL/Can.o
+ .bss.can_rxTail
+                0x00000000200000d8        0x1 build/ecu1/boot/MCAL/Can.o
+ .bss.can_txBusy
+                0x00000000200000d9        0x3 build/ecu1/boot/MCAL/Can.o
+ .bss.can_txPduOfMailbox
+                0x00000000200000dc        0x6 build/ecu1/boot/MCAL/Can.o
+ .bss.confCount
+                0x00000000200000e2        0x1 build/ecu1/boot/Services/CanTp.o
+ .bss.confHead  0x00000000200000e3        0x1 build/ecu1/boot/Services/CanTp.o
+ .bss.confQ     0x00000000200000e4        0x4 build/ecu1/boot/Services/CanTp.o
+ .bss.fcFrame   0x00000000200000e8        0x8 build/ecu1/boot/Services/CanTp.o
+ .bss.fcPending
+                0x00000000200000f0        0x1 build/ecu1/boot/Services/CanTp.o
+ *fill*         0x00000000200000f1        0x3 
+ .bss.rx        0x00000000200000f4      0x114 build/ecu1/boot/Services/CanTp.o
+ .bss.tx        0x0000000020000208       0x24 build/ecu1/boot/Services/CanTp.o
+ .bss.dcm_msg   0x000000002000022c       0x14 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_rcrrpBuf
+                0x0000000020000240        0x3 build/ecu1/boot/Services/Dcm.o
+ *fill*         0x0000000020000243        0x1 
+ .bss.dcm_rcrrpTimer
+                0x0000000020000244        0x4 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_reqBuf
+                0x0000000020000248      0x108 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_reqFunctional
+                0x0000000020000350        0x1 build/ecu1/boot/Services/Dcm.o
+ *fill*         0x0000000020000351        0x1 
+ .bss.dcm_reqLen
+                0x0000000020000352        0x2 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_resBuf
+                0x0000000020000354      0x108 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_resLen
+                0x000000002000045c        0x2 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_resetArmed
+                0x000000002000045e        0x1 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_resetRequested
+                0x000000002000045f        0x1 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_resetTimer
+                0x0000000020000460        0x4 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_s3Timer
+                0x0000000020000464        0x4 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_session
+                0x0000000020000468        0x1 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_state
+                0x0000000020000469        0x1 build/ecu1/boot/Services/Dcm.o
+ .bss.dcm_suppressPos
+                0x000000002000046a        0x1 build/ecu1/boot/Services/Dcm.o
+ *fill*         0x000000002000046b        0x1 
+ .bss.dcm_svc   0x000000002000046c        0x4 build/ecu1/boot/Services/Dcm.o
+ .bss.boot      0x0000000020000470       0x18 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .bss.boot_hdrBuf
+                0x0000000020000488      0x400 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ *(COMMON)
+                0x0000000020000888                . = ALIGN (0x4)
+                0x0000000020000888                _ebss = .
+
+._stack_check   0x0000000020000888      0x800
+                0x0000000020000888                . = ALIGN (0x8)
+                0x0000000020001088                . = (. + _Min_Stack_Size)
+ *fill*         0x0000000020000888      0x800 
+OUTPUT(build/ecu1/boot/boot_mcu1.elf elf32-littlearm)
+LOAD linker stubs
+
+.debug_info     0x0000000000000000     0x6634
+ .debug_info    0x0000000000000000      0x3e7 build/ecu1/boot/Common/Lib.o
+ .debug_info    0x00000000000003e7      0x17b build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_info    0x0000000000000562      0x3f3 build/ecu1/boot/MCAL/Mcu.o
+ .debug_info    0x0000000000000955      0x430 build/ecu1/boot/MCAL/Port.o
+ .debug_info    0x0000000000000d85      0x2d5 build/ecu1/boot/MCAL/Dio.o
+ .debug_info    0x000000000000105a      0x237 build/ecu1/boot/MCAL/Gpt.o
+ .debug_info    0x0000000000001291       0xf8 build/ecu1/boot/MCAL/Wdg.o
+ .debug_info    0x0000000000001389      0x860 build/ecu1/boot/MCAL/Can.o
+ .debug_info    0x0000000000001be9      0x42e build/ecu1/boot/ECUAL/CanIf.o
+ .debug_info    0x0000000000002017      0x156 build/ecu1/boot/Config/Port_Cfg.o
+ .debug_info    0x000000000000216d      0x284 build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_info    0x00000000000023f1      0x5ec build/ecu1/boot/MCAL/Fls.o
+ .debug_info    0x00000000000029dd      0x12f build/ecu1/boot/Config/Fls_Cfg.o
+ .debug_info    0x0000000000002b0c      0xaed build/ecu1/boot/Services/CanTp.o
+ .debug_info    0x00000000000035f9      0x220 build/ecu1/boot/Services/PduR.o
+ .debug_info    0x0000000000003819      0xdbc build/ecu1/boot/Services/Dcm.o
+ .debug_info    0x00000000000045d5      0x174 build/ecu1/boot/Services/Crc.o
+ .debug_info    0x0000000000004749      0x804 build/ecu1/boot/Services/BootIf.o
+ .debug_info    0x0000000000004f4d      0x2fb build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .debug_info    0x0000000000005248      0x4fe build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_info    0x0000000000005746      0x363 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_info    0x0000000000005aa9      0xa68 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_info    0x0000000000006511      0x123 build/ecu1/boot/Bootloader/Boot_Info.o
+
+.debug_abbrev   0x0000000000000000     0x228c
+ .debug_abbrev  0x0000000000000000      0x10a build/ecu1/boot/Common/Lib.o
+ .debug_abbrev  0x000000000000010a       0xf3 build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_abbrev  0x00000000000001fd      0x1a7 build/ecu1/boot/MCAL/Mcu.o
+ .debug_abbrev  0x00000000000003a4      0x185 build/ecu1/boot/MCAL/Port.o
+ .debug_abbrev  0x0000000000000529      0x1c5 build/ecu1/boot/MCAL/Dio.o
+ .debug_abbrev  0x00000000000006ee      0x12c build/ecu1/boot/MCAL/Gpt.o
+ .debug_abbrev  0x000000000000081a       0x7d build/ecu1/boot/MCAL/Wdg.o
+ .debug_abbrev  0x0000000000000897      0x1f3 build/ecu1/boot/MCAL/Can.o
+ .debug_abbrev  0x0000000000000a8a      0x1b1 build/ecu1/boot/ECUAL/CanIf.o
+ .debug_abbrev  0x0000000000000c3b       0xad build/ecu1/boot/Config/Port_Cfg.o
+ .debug_abbrev  0x0000000000000ce8       0xc2 build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_abbrev  0x0000000000000daa      0x26a build/ecu1/boot/MCAL/Fls.o
+ .debug_abbrev  0x0000000000001014       0xa9 build/ecu1/boot/Config/Fls_Cfg.o
+ .debug_abbrev  0x00000000000010bd      0x35e build/ecu1/boot/Services/CanTp.o
+ .debug_abbrev  0x000000000000141b       0xe7 build/ecu1/boot/Services/PduR.o
+ .debug_abbrev  0x0000000000001502      0x3d6 build/ecu1/boot/Services/Dcm.o
+ .debug_abbrev  0x00000000000018d8       0xc9 build/ecu1/boot/Services/Crc.o
+ .debug_abbrev  0x00000000000019a1      0x1e5 build/ecu1/boot/Services/BootIf.o
+ .debug_abbrev  0x0000000000001b86       0xf1 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .debug_abbrev  0x0000000000001c77      0x181 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_abbrev  0x0000000000001df8      0x181 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_abbrev  0x0000000000001f79      0x28f build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_abbrev  0x0000000000002208       0x84 build/ecu1/boot/Bootloader/Boot_Info.o
+
+.debug_loc      0x0000000000000000     0x339c
+ .debug_loc     0x0000000000000000      0x4f0 build/ecu1/boot/Common/Lib.o
+ .debug_loc     0x00000000000004f0       0xa5 build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_loc     0x0000000000000595       0xa0 build/ecu1/boot/MCAL/Mcu.o
+ .debug_loc     0x0000000000000635      0x145 build/ecu1/boot/MCAL/Port.o
+ .debug_loc     0x000000000000077a      0x128 build/ecu1/boot/MCAL/Dio.o
+ .debug_loc     0x00000000000008a2       0x15 build/ecu1/boot/MCAL/Gpt.o
+ .debug_loc     0x00000000000008b7      0x480 build/ecu1/boot/MCAL/Can.o
+ .debug_loc     0x0000000000000d37      0x13d build/ecu1/boot/ECUAL/CanIf.o
+ .debug_loc     0x0000000000000e74      0x4f0 build/ecu1/boot/MCAL/Fls.o
+ .debug_loc     0x0000000000001364      0x72b build/ecu1/boot/Services/CanTp.o
+ .debug_loc     0x0000000000001a8f       0xde build/ecu1/boot/Services/PduR.o
+ .debug_loc     0x0000000000001b6d      0xa00 build/ecu1/boot/Services/Dcm.o
+ .debug_loc     0x000000000000256d      0x118 build/ecu1/boot/Services/Crc.o
+ .debug_loc     0x0000000000002685      0x29c build/ecu1/boot/Services/BootIf.o
+ .debug_loc     0x0000000000002921      0x1e1 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_loc     0x0000000000002b02       0x8f build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_loc     0x0000000000002b91      0x80b build/ecu1/boot/Bootloader/Boot_Dcm.o
+
+.debug_aranges  0x0000000000000000      0x538
+ .debug_aranges
+                0x0000000000000000       0x50 build/ecu1/boot/Common/Lib.o
+ .debug_aranges
+                0x0000000000000050       0x28 build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_aranges
+                0x0000000000000078       0x48 build/ecu1/boot/MCAL/Mcu.o
+ .debug_aranges
+                0x00000000000000c0       0x28 build/ecu1/boot/MCAL/Port.o
+ .debug_aranges
+                0x00000000000000e8       0x30 build/ecu1/boot/MCAL/Dio.o
+ .debug_aranges
+                0x0000000000000118       0x40 build/ecu1/boot/MCAL/Gpt.o
+ .debug_aranges
+                0x0000000000000158       0x28 build/ecu1/boot/MCAL/Wdg.o
+ .debug_aranges
+                0x0000000000000180       0x58 build/ecu1/boot/MCAL/Can.o
+ .debug_aranges
+                0x00000000000001d8       0x38 build/ecu1/boot/ECUAL/CanIf.o
+ .debug_aranges
+                0x0000000000000210       0x18 build/ecu1/boot/Config/Port_Cfg.o
+ .debug_aranges
+                0x0000000000000228       0x18 build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_aranges
+                0x0000000000000240       0x58 build/ecu1/boot/MCAL/Fls.o
+ .debug_aranges
+                0x0000000000000298       0x18 build/ecu1/boot/Config/Fls_Cfg.o
+ .debug_aranges
+                0x00000000000002b0       0x60 build/ecu1/boot/Services/CanTp.o
+ .debug_aranges
+                0x0000000000000310       0x30 build/ecu1/boot/Services/PduR.o
+ .debug_aranges
+                0x0000000000000340       0x78 build/ecu1/boot/Services/Dcm.o
+ .debug_aranges
+                0x00000000000003b8       0x20 build/ecu1/boot/Services/Crc.o
+ .debug_aranges
+                0x00000000000003d8       0x60 build/ecu1/boot/Services/BootIf.o
+ .debug_aranges
+                0x0000000000000438       0x18 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .debug_aranges
+                0x0000000000000450       0x20 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_aranges
+                0x0000000000000470       0x38 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_aranges
+                0x00000000000004a8       0x78 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_aranges
+                0x0000000000000520       0x18 build/ecu1/boot/Bootloader/Boot_Info.o
+
+.debug_ranges   0x0000000000000000      0x790
+ .debug_ranges  0x0000000000000000       0x40 build/ecu1/boot/Common/Lib.o
+ .debug_ranges  0x0000000000000040       0x18 build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_ranges  0x0000000000000058       0x58 build/ecu1/boot/MCAL/Mcu.o
+ .debug_ranges  0x00000000000000b0       0x30 build/ecu1/boot/MCAL/Port.o
+ .debug_ranges  0x00000000000000e0       0x38 build/ecu1/boot/MCAL/Dio.o
+ .debug_ranges  0x0000000000000118       0x30 build/ecu1/boot/MCAL/Gpt.o
+ .debug_ranges  0x0000000000000148       0x18 build/ecu1/boot/MCAL/Wdg.o
+ .debug_ranges  0x0000000000000160       0xb8 build/ecu1/boot/MCAL/Can.o
+ .debug_ranges  0x0000000000000218       0x28 build/ecu1/boot/ECUAL/CanIf.o
+ .debug_ranges  0x0000000000000240       0x98 build/ecu1/boot/MCAL/Fls.o
+ .debug_ranges  0x00000000000002d8      0x118 build/ecu1/boot/Services/CanTp.o
+ .debug_ranges  0x00000000000003f0       0x20 build/ecu1/boot/Services/PduR.o
+ .debug_ranges  0x0000000000000410      0x1c0 build/ecu1/boot/Services/Dcm.o
+ .debug_ranges  0x00000000000005d0       0x10 build/ecu1/boot/Services/Crc.o
+ .debug_ranges  0x00000000000005e0       0x80 build/ecu1/boot/Services/BootIf.o
+ .debug_ranges  0x0000000000000660       0x28 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_ranges  0x0000000000000688       0x28 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_ranges  0x00000000000006b0       0xe0 build/ecu1/boot/Bootloader/Boot_Dcm.o
+
+.debug_macro    0x0000000000000000     0x2449
+ .debug_macro   0x0000000000000000       0x3c build/ecu1/boot/Common/Lib.o
+ .debug_macro   0x000000000000003c      0xa78 build/ecu1/boot/Common/Lib.o
+ .debug_macro   0x0000000000000ab4      0x34e build/ecu1/boot/Common/Lib.o
+ .debug_macro   0x0000000000000e02      0x16d build/ecu1/boot/Common/Lib.o
+ .debug_macro   0x0000000000000f6f       0x3a build/ecu1/boot/Common/Lib.o
+ .debug_macro   0x0000000000000fa9       0x38 build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_macro   0x0000000000000fe1       0x55 build/ecu1/boot/MCAL/Mcu.o
+ .debug_macro   0x0000000000001036      0x33a build/ecu1/boot/MCAL/Mcu.o
+ .debug_macro   0x0000000000001370       0x6b build/ecu1/boot/MCAL/Port.o
+ .debug_macro   0x00000000000013db       0x22 build/ecu1/boot/MCAL/Port.o
+ .debug_macro   0x00000000000013fd       0x64 build/ecu1/boot/MCAL/Port.o
+ .debug_macro   0x0000000000001461       0x1c build/ecu1/boot/MCAL/Port.o
+ .debug_macro   0x000000000000147d       0x34 build/ecu1/boot/MCAL/Port.o
+ .debug_macro   0x00000000000014b1       0x62 build/ecu1/boot/MCAL/Dio.o
+ .debug_macro   0x0000000000001513       0x1c build/ecu1/boot/MCAL/Dio.o
+ .debug_macro   0x000000000000152f       0x4f build/ecu1/boot/MCAL/Gpt.o
+ .debug_macro   0x000000000000157e       0x4b build/ecu1/boot/MCAL/Wdg.o
+ .debug_macro   0x00000000000015c9      0x334 build/ecu1/boot/MCAL/Wdg.o
+ .debug_macro   0x00000000000018fd       0x79 build/ecu1/boot/MCAL/Can.o
+ .debug_macro   0x0000000000001976       0x7b build/ecu1/boot/ECUAL/CanIf.o
+ .debug_macro   0x00000000000019f1       0x40 build/ecu1/boot/ECUAL/CanIf.o
+ .debug_macro   0x0000000000001a31       0x10 build/ecu1/boot/ECUAL/CanIf.o
+ .debug_macro   0x0000000000001a41       0x62 build/ecu1/boot/Config/Port_Cfg.o
+ .debug_macro   0x0000000000001aa3       0x71 build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_macro   0x0000000000001b14       0x3a build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_macro   0x0000000000001b4e       0x6a build/ecu1/boot/MCAL/Fls.o
+ .debug_macro   0x0000000000001bb8       0x76 build/ecu1/boot/MCAL/Fls.o
+ .debug_macro   0x0000000000001c2e       0x4f build/ecu1/boot/Config/Fls_Cfg.o
+ .debug_macro   0x0000000000001c7d       0xc9 build/ecu1/boot/Services/CanTp.o
+ .debug_macro   0x0000000000001d46       0x34 build/ecu1/boot/Services/CanTp.o
+ .debug_macro   0x0000000000001d7a       0x61 build/ecu1/boot/Services/PduR.o
+ .debug_macro   0x0000000000001ddb       0x10 build/ecu1/boot/Services/PduR.o
+ .debug_macro   0x0000000000001deb       0xbe build/ecu1/boot/Services/PduR.o
+ .debug_macro   0x0000000000001ea9       0x72 build/ecu1/boot/Services/Dcm.o
+ .debug_macro   0x0000000000001f1b       0xb8 build/ecu1/boot/Services/Dcm.o
+ .debug_macro   0x0000000000001fd3       0x3c build/ecu1/boot/Services/Crc.o
+ .debug_macro   0x000000000000200f       0x6c build/ecu1/boot/Services/BootIf.o
+ .debug_macro   0x000000000000207b       0x2e build/ecu1/boot/Services/BootIf.o
+ .debug_macro   0x00000000000020a9       0x54 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .debug_macro   0x00000000000020fd       0x22 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .debug_macro   0x000000000000211f       0xfb build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x000000000000221a       0x46 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000002260       0x10 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_macro   0x0000000000002270       0x98 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_macro   0x0000000000002308       0x34 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_macro   0x000000000000233c       0xa7 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_macro   0x00000000000023e3       0x1c build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_macro   0x00000000000023ff       0x4a build/ecu1/boot/Bootloader/Boot_Info.o
+
+.debug_line     0x0000000000000000     0x43b8
+ .debug_line    0x0000000000000000      0x249 build/ecu1/boot/Common/Lib.o
+ .debug_line    0x0000000000000249      0x145 build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_line    0x000000000000038e      0x38e build/ecu1/boot/MCAL/Mcu.o
+ .debug_line    0x000000000000071c      0x1bb build/ecu1/boot/MCAL/Port.o
+ .debug_line    0x00000000000008d7      0x1a8 build/ecu1/boot/MCAL/Dio.o
+ .debug_line    0x0000000000000a7f      0x190 build/ecu1/boot/MCAL/Gpt.o
+ .debug_line    0x0000000000000c0f       0xfe build/ecu1/boot/MCAL/Wdg.o
+ .debug_line    0x0000000000000d0d      0x69b build/ecu1/boot/MCAL/Can.o
+ .debug_line    0x00000000000013a8      0x23b build/ecu1/boot/ECUAL/CanIf.o
+ .debug_line    0x00000000000015e3       0xbc build/ecu1/boot/Config/Port_Cfg.o
+ .debug_line    0x000000000000169f       0xef build/ecu1/boot/Config/CanIf_Cfg.o
+ .debug_line    0x000000000000178e      0x465 build/ecu1/boot/MCAL/Fls.o
+ .debug_line    0x0000000000001bf3       0xb6 build/ecu1/boot/Config/Fls_Cfg.o
+ .debug_line    0x0000000000001ca9      0x821 build/ecu1/boot/Services/CanTp.o
+ .debug_line    0x00000000000024ca      0x112 build/ecu1/boot/Services/PduR.o
+ .debug_line    0x00000000000025dc      0xa49 build/ecu1/boot/Services/Dcm.o
+ .debug_line    0x0000000000003025      0x127 build/ecu1/boot/Services/Crc.o
+ .debug_line    0x000000000000314c      0x458 build/ecu1/boot/Services/BootIf.o
+ .debug_line    0x00000000000035a4       0xcd build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .debug_line    0x0000000000003671      0x29a build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_line    0x000000000000390b      0x276 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_line    0x0000000000003b81      0x77f build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .debug_line    0x0000000000004300       0xb8 build/ecu1/boot/Bootloader/Boot_Info.o
+
+.debug_str      0x0000000000000000     0x6b03
+ .debug_str     0x0000000000000000     0x398d build/ecu1/boot/Common/Lib.o
+                                       0x3b6e (size before relaxing)
+ .debug_str     0x000000000000398d       0xbd build/ecu1/boot/Startup/startup_stm32f103.o
+                                       0x3bb0 (size before relaxing)
+ .debug_str     0x0000000000003a4a      0xfae build/ecu1/boot/MCAL/Mcu.o
+                                       0x4ab4 (size before relaxing)
+ .debug_str     0x00000000000049f8      0x459 build/ecu1/boot/MCAL/Port.o
+                                       0x4d82 (size before relaxing)
+ .debug_str     0x0000000000004e51       0x4b build/ecu1/boot/MCAL/Dio.o
+                                       0x4c0f (size before relaxing)
+ .debug_str     0x0000000000004e9c       0x7e build/ecu1/boot/MCAL/Gpt.o
+                                       0x499c (size before relaxing)
+ .debug_str     0x0000000000004f1a       0x31 build/ecu1/boot/MCAL/Wdg.o
+                                       0x4907 (size before relaxing)
+ .debug_str     0x0000000000004f4b      0x307 build/ecu1/boot/MCAL/Can.o
+                                       0x4c50 (size before relaxing)
+ .debug_str     0x0000000000005252      0x325 build/ecu1/boot/ECUAL/CanIf.o
+                                       0x4073 (size before relaxing)
+ .debug_str     0x0000000000005577       0x28 build/ecu1/boot/Config/Port_Cfg.o
+                                       0x3eed (size before relaxing)
+ .debug_str     0x000000000000559f       0xa6 build/ecu1/boot/Config/CanIf_Cfg.o
+                                       0x404e (size before relaxing)
+ .debug_str     0x0000000000005645      0x2ca build/ecu1/boot/MCAL/Fls.o
+                                       0x4c14 (size before relaxing)
+ .debug_str     0x000000000000590f       0x11 build/ecu1/boot/Config/Fls_Cfg.o
+                                       0x3d70 (size before relaxing)
+ .debug_str     0x0000000000005920      0x2be build/ecu1/boot/Services/CanTp.o
+                                       0x42b4 (size before relaxing)
+ .debug_str     0x0000000000005bde      0x43b build/ecu1/boot/Services/PduR.o
+                                       0x40b1 (size before relaxing)
+ .debug_str     0x0000000000006019      0x424 build/ecu1/boot/Services/Dcm.o
+                                       0x443c (size before relaxing)
+ .debug_str     0x000000000000643d       0x4b build/ecu1/boot/Services/Crc.o
+                                       0x3b59 (size before relaxing)
+ .debug_str     0x0000000000006488      0x2da build/ecu1/boot/Services/BootIf.o
+                                       0x406f (size before relaxing)
+ .debug_str     0x0000000000006762       0xad build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+                                       0x40fb (size before relaxing)
+ .debug_str     0x000000000000680f       0xee build/ecu1/boot/Bootloader/Boot_Main.o
+                                       0x484a (size before relaxing)
+ .debug_str     0x00000000000068fd       0x6b build/ecu1/boot/Bootloader/Boot_Ctrl.o
+                                       0x4f77 (size before relaxing)
+ .debug_str     0x0000000000006968      0x17a build/ecu1/boot/Bootloader/Boot_Dcm.o
+                                       0x48b0 (size before relaxing)
+ .debug_str     0x0000000000006ae2       0x21 build/ecu1/boot/Bootloader/Boot_Info.o
+                                       0x3d8f (size before relaxing)
+
+.comment        0x0000000000000000       0x33
+ .comment       0x0000000000000000       0x33 build/ecu1/boot/Common/Lib.o
+                                         0x34 (size before relaxing)
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Startup/startup_stm32f103.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/MCAL/Mcu.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/MCAL/Port.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/MCAL/Dio.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/MCAL/Gpt.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/MCAL/Wdg.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/MCAL/Can.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/ECUAL/CanIf.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Config/Port_Cfg.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Config/CanIf_Cfg.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/MCAL/Fls.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Config/Fls_Cfg.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Services/CanTp.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Services/PduR.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Services/Dcm.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Services/Crc.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Services/BootIf.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Bootloader/Boot_Main.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .comment       0x0000000000000033       0x34 build/ecu1/boot/Bootloader/Boot_Info.o
+
+.ARM.attributes
+                0x0000000000000000       0x2d
+ .ARM.attributes
+                0x0000000000000000       0x2d build/ecu1/boot/Common/Lib.o
+ .ARM.attributes
+                0x000000000000002d       0x2d build/ecu1/boot/Startup/startup_stm32f103.o
+ .ARM.attributes
+                0x000000000000005a       0x2d build/ecu1/boot/MCAL/Mcu.o
+ .ARM.attributes
+                0x0000000000000087       0x2d build/ecu1/boot/MCAL/Port.o
+ .ARM.attributes
+                0x00000000000000b4       0x2d build/ecu1/boot/MCAL/Dio.o
+ .ARM.attributes
+                0x00000000000000e1       0x2d build/ecu1/boot/MCAL/Gpt.o
+ .ARM.attributes
+                0x000000000000010e       0x2d build/ecu1/boot/MCAL/Wdg.o
+ .ARM.attributes
+                0x000000000000013b       0x2d build/ecu1/boot/MCAL/Can.o
+ .ARM.attributes
+                0x0000000000000168       0x2d build/ecu1/boot/ECUAL/CanIf.o
+ .ARM.attributes
+                0x0000000000000195       0x33 build/ecu1/boot/Config/Port_Cfg.o
+ .ARM.attributes
+                0x00000000000001c8       0x33 build/ecu1/boot/Config/CanIf_Cfg.o
+ .ARM.attributes
+                0x00000000000001fb       0x2d build/ecu1/boot/MCAL/Fls.o
+ .ARM.attributes
+                0x0000000000000228       0x33 build/ecu1/boot/Config/Fls_Cfg.o
+ .ARM.attributes
+                0x000000000000025b       0x2d build/ecu1/boot/Services/CanTp.o
+ .ARM.attributes
+                0x0000000000000288       0x2d build/ecu1/boot/Services/PduR.o
+ .ARM.attributes
+                0x00000000000002b5       0x2d build/ecu1/boot/Services/Dcm.o
+ .ARM.attributes
+                0x00000000000002e2       0x2d build/ecu1/boot/Services/Crc.o
+ .ARM.attributes
+                0x000000000000030f       0x2d build/ecu1/boot/Services/BootIf.o
+ .ARM.attributes
+                0x000000000000033c       0x33 build/ecu1/boot/Config/Dcm_Cfg_Boot.o
+ .ARM.attributes
+                0x000000000000036f       0x2d build/ecu1/boot/Bootloader/Boot_Main.o
+ .ARM.attributes
+                0x000000000000039c       0x2d build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .ARM.attributes
+                0x00000000000003c9       0x2d build/ecu1/boot/Bootloader/Boot_Dcm.o
+ .ARM.attributes
+                0x00000000000003f6       0x33 build/ecu1/boot/Bootloader/Boot_Info.o
+
+.debug_frame    0x0000000000000000      0xab4
+ .debug_frame   0x0000000000000000       0xa4 build/ecu1/boot/Common/Lib.o
+ .debug_frame   0x00000000000000a4       0x38 build/ecu1/boot/Startup/startup_stm32f103.o
+ .debug_frame   0x00000000000000dc       0x80 build/ecu1/boot/MCAL/Mcu.o
+ .debug_frame   0x000000000000015c       0x48 build/ecu1/boot/MCAL/Port.o
+ .debug_frame   0x00000000000001a4       0x48 build/ecu1/boot/MCAL/Dio.o
+ .debug_frame   0x00000000000001ec       0x6c build/ecu1/boot/MCAL/Gpt.o
+ .debug_frame   0x0000000000000258       0x30 build/ecu1/boot/MCAL/Wdg.o
+ .debug_frame   0x0000000000000288       0xec build/ecu1/boot/MCAL/Can.o
+ .debug_frame   0x0000000000000374       0x80 build/ecu1/boot/ECUAL/CanIf.o
+ .debug_frame   0x00000000000003f4       0xd0 build/ecu1/boot/MCAL/Fls.o
+ .debug_frame   0x00000000000004c4      0x134 build/ecu1/boot/Services/CanTp.o
+ .debug_frame   0x00000000000005f8       0x40 build/ecu1/boot/Services/PduR.o
+ .debug_frame   0x0000000000000638      0x150 build/ecu1/boot/Services/Dcm.o
+ .debug_frame   0x0000000000000788       0x28 build/ecu1/boot/Services/Crc.o
+ .debug_frame   0x00000000000007b0      0x128 build/ecu1/boot/Services/BootIf.o
+ .debug_frame   0x00000000000008d8       0x30 build/ecu1/boot/Bootloader/Boot_Main.o
+ .debug_frame   0x0000000000000908       0x6c build/ecu1/boot/Bootloader/Boot_Ctrl.o
+ .debug_frame   0x0000000000000974      0x140 build/ecu1/boot/Bootloader/Boot_Dcm.o

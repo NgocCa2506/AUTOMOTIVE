@@ -1,0 +1,36 @@
+module App.Components
+
+AppIcon 1.0 AppIcon.qml
+BottonTabButton 1.0 BottonTabButton.qml
+ClimateBar 1.0 ClimateBar.qml
+EnergyView 1.0 EnergyView.qml
+IconButton 1.0 IconButton.qml
+NavTabBar 1.0 NavTabBar.qml
+NavTabButton 1.0 NavTabButton.qml
+NowPlayingCard 1.0 NowPlayingCard.qml
+Seg 1.0 Seg.qml
+Sep 1.0 Sep.qml
+SettingsView 1.0 SettingsView.qml
+SideRail 1.0 SideRail.qml
+SliderCard 1.0 SliderCard.qml
+StatCard 1.0 StatCard.qml
+StatusBar 1.0 StatusBar.qml
+Surface 1.0 Surface.qml
+SwitchControl 1.0 SwitchControl.qml
+SwitchRow 1.0 SwitchRow.qml
+Temp 1.0 Temp.qml
+ThemeToggle 1.0 ThemeToggle.qml
+ToggleTile 1.0 ToggleTile.qml
+TransportButton 1.0 TransportButton.qml
+ValueRow 1.0 ValueRow.qml
+ValueSlider 1.0 ValueSlider.qml
+WeatherTexture 1.0 WeatherTexture.qml
+WidgetPicker 1.0 WidgetPicker.qml
+RamonTirePressurePanel 1.0 RamonTirePressurePanel.qml
+RamonTirePressureInfo 1.0 RamonTirePressureInfo.qml
+
+RamonVehiclePartPanel 1.0 RamonVehiclePartPanel.qml
+VehicleNotifications 1.0 VehicleNotifications.qml
+LockMenu 1.0 LockMenu.qml
+MenuButton 1.0 MenuButton.qml
+UpdateProgressOverlay 1.0 UpdateProgressOverlay.qml

@@ -1,0 +1,2 @@
+Test của gateway chạy trên PC cùng firmware STM32: Auto_STM32/Test_Host/cosim
+  make -C Auto_STM32/Test_Host/cosim ESP32_DIR=<đường dẫn ESP32_Gateway>

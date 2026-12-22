@@ -1,0 +1,52 @@
+== BOOT TEST (host) ECU1, OTA 24481 B ==
+-- A. OTA tester script (same code as board B)
+  ideal bus                        : PASS  [17039 ms, 4077 frames, 2 resets, 23 pages erased]
+  [PASS] full OTA incl. interrupted round, DTC area untouched
+  random bus, seed 1               : PASS  [17177 ms, 4077 frames, 2 resets, 23 pages erased]
+  [PASS] full OTA on random bus
+  random bus, seed 2               : PASS  [17199 ms, 4077 frames, 2 resets, 23 pages erased]
+  [PASS] full OTA on random bus
+  random bus, seed 3               : PASS  [17203 ms, 4077 frames, 2 resets, 23 pages erased]
+  [PASS] full OTA on random bus
+  random bus, seed 4               : PASS  [17227 ms, 4077 frames, 2 resets, 23 pages erased]
+  [PASS] full OTA on random bus
+  random bus, seed 5               : PASS  [17184 ms, 4077 frames, 2 resets, 23 pages erased]
+  [PASS] full OTA on random bus
+  empty ECU (starts in Bootloader) : PASS  [16031 ms, 4076 frames, 1 resets, 1 pages erased]
+  [PASS] OTA of an empty ECU
+-- B. Bootloader details
+  [PASS] blank App -> stay in Bootloader
+  [PASS] 22 F1A0 F189 F180 -> mode 1, no App version, Boot 1.0.0
+  [PASS] 31 in Default session -> NRC 7F
+  [PASS] 19 in Bootloader -> NRC 11 (DTC services only in the App)
+  [PASS] 10 02 in Bootloader (from Default) -> 50 02
+  [PASS] 34 before erase -> NRC 70
+  [PASS] Fls: bootloader / Boot Info protected
+  [PASS] Fls: bootloader cannot touch DTC area
+  [PASS] 31 FF00 -> 78 pending, then 71 .. 00
+  [PASS] 34 wrong address -> NRC 31
+  [PASS] 34 size > 1 KB + 44 KB -> NRC 31
+  [PASS] 34 size = header only -> NRC 31
+  [PASS] FF01 before download -> NRC 24
+  [PASS] 34 OK -> max block length 0x0102
+  [PASS] 36 wrong BSC -> NRC 73
+  [PASS] 36 BSC 01 -> 76 01
+  [PASS] 36 repeated BSC 01 (lost response) -> 76 01, ignored
+  [PASS] 37 before all data -> NRC 24
+  [PASS] header bytes kept in RAM, not in flash
+-- C. FF01 rules + OTA Flag
+  [PASS] OTA Flag -> Programming session, flag kept
+  [PASS] image of another ECU -> FF01 status 01, header not written, flag kept
+  [PASS] 1 bit corrupted in App -> FF01 status 01, header not written, flag kept
+  [PASS] 1 bit corrupted in header -> FF01 status 01
+  [PASS] 130-byte blocks (header split over blocks) -> OK, header written, flag cleared
+  [PASS] FF01 a second time -> NRC 24
+  [PASS] 11 01 -> reset -> App runs
+-- D. Robustness
+  [PASS] power loss during 36 -> Bootloader again, flag kept
+  [PASS]   App version FF FF FF (no header)
+  [PASS] S3 timeout with invalid App -> no reset, Default session, still in Bootloader
+  [PASS] retry after power loss -> OK
+  [PASS] 10 02 but tester gone (App still valid) -> S3 -> flag cleared -> App
+  [PASS] 10 01 in Bootloader with valid App -> flag cleared -> App
+BOOT ECU1: 39 passed, 0 failed

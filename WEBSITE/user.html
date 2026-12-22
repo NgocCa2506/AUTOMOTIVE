@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang='vi'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>User - ESP32 Manager</title>
+<script src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2'></script>
+<link rel='stylesheet' href='styles.css'>
+<style>
+body{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);min-height:100vh;margin:0;padding:20px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.wrapper{max-width:1000px;margin:0 auto}
+.user-header{background:#fff;padding:30px;border-radius:16px;margin-bottom:24px;text-align:center;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+.user-header h1{color:#1f2937;font-size:32px;margin:0 0 8px;font-weight:700}
+.user-header p{color:#6b7280;font-size:15px;margin:0}
+.controls-section{background:#fff;padding:20px;border-radius:16px;margin-bottom:20px;box-shadow:0 2px 12px rgba(0,0,0,.06);display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.search-box{flex:1;min-width:250px;position:relative}
+.search-box input{width:100%;padding:12px 16px 12px 42px;border:2px solid #e5e7eb;border-radius:10px;font-size:14px;box-sizing:border-box;transition:all .2s}
+.search-box input:focus,.sort-select:focus{outline:none;border-color:#667eea;box-shadow:0 0 0 3px rgba(102,126,234,.1)}
+.search-icon{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:18px}
+.sort-select{padding:12px 16px;border:2px solid #e5e7eb;border-radius:10px;font-size:14px;background:#fff;cursor:pointer;min-width:180px}
+.stats-badge{padding:8px 16px;background:#f3f4f6;border-radius:8px;font-size:13px;color:#4b5563;font-weight:600}
+.realtime-indicator{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;background:#d1fae5;color:#059669;border-radius:6px;font-size:12px;font-weight:600}
+.realtime-indicator.off{background:#fee2e2;color:#dc2626}
+.realtime-dot{width:6px;height:6px;background:currentColor;border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.container{background:#fff;padding:24px;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+.file-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+.file-card{border:2px solid #e5e7eb;border-radius:12px;padding:20px;transition:all .3s}
+.file-card:hover{border-color:#667eea;box-shadow:0 8px 24px rgba(102,126,234,.15);transform:translateY(-2px)}
+.file-card-header{display:flex;gap:12px;margin-bottom:12px}
+.file-icon{font-size:32px}
+.file-name{font-size:16px;font-weight:600;color:#1f2937;margin:0 0 4px;word-break:break-word}
+.file-version{font-size:13px;color:#6b7280;margin:0}
+.file-status-badge{padding:4px 10px;border-radius:6px;font-size:11px;font-weight:600;display:inline-block;margin-bottom:12px}
+.status-pending{background:#f3f4f6;color:#4b5563}
+.status-uploading{background:#fef3c7;color:#d97706}
+.status-completed{background:#d1fae5;color:#059669}
+.progress-bar{height:6px;background:#e5e7eb;border-radius:3px;overflow:hidden;margin-bottom:12px}
+.progress-fill{height:100%;width:40%;background:linear-gradient(90deg,#667eea,#764ba2);border-radius:3px;animation:slide 1.4s ease-in-out infinite}
+@keyframes slide{0%{margin-left:-40%}100%{margin-left:100%}}
+.file-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0;padding:12px;background:#f9fafb;border-radius:8px}
+.meta-item{display:flex;flex-direction:column;gap:2px}
+.meta-label{font-size:11px;color:#9ca3af;text-transform:uppercase;font-weight:600}
+.meta-value{font-size:13px;color:#374151;font-weight:500}
+.btn-download{display:block;padding:10px 16px;background:linear-gradient(135deg,#667eea,#764ba2);color:#fff;text-decoration:none;border-radius:8px;text-align:center;font-size:14px;font-weight:600;margin-top:12px}
+.btn-download:hover{box-shadow:0 4px 12px rgba(102,126,234,.4)}
+.skeleton-card{border:2px solid #e5e7eb;border-radius:12px;padding:20px;animation:pulse 1.5s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.5}}
+.skeleton-line{height:16px;background:#e5e7eb;border-radius:4px;margin-bottom:12px}
+.skeleton-line.short{width:60%}
+.empty-state{text-align:center;padding:60px 20px;grid-column:1/-1}
+.empty-icon{font-size:64px;opacity:.3}
+.empty-title{font-size:20px;font-weight:600;color:#1f2937;margin:8px 0}
+.empty-text{font-size:14px;color:#6b7280;margin:0}
+.toast{position:fixed;bottom:24px;right:24px;background:#fff;padding:16px 20px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.15);display:flex;align-items:center;gap:12px;transform:translateY(100px);opacity:0;transition:all .3s;z-index:1000;max-width:320px}
+.toast.show{transform:translateY(0);opacity:1}
+.toast-icon{font-size:24px}
+.toast-title{font-weight:600;font-size:14px;color:#1f2937;margin:0 0 2px}
+.toast-message{font-size:13px;color:#6b7280;margin:0}
+@media(max-width:768px){.file-grid{grid-template-columns:1fr}.controls-section{flex-direction:column;align-items:stretch}.toast{right:16px;left:16px;bottom:16px;max-width:none}}
+</style>
+</head>
+<body>
+<script src='auth.js'></script>
+<script>
+requireAuth('user');
+window.onload=function(){addLogoutButton();};
+</script>
+<div class='wrapper'>
+<div class='user-header'><h1>👤 Danh Sách Firmware</h1><p>Xem và tải xuống các file firmware trong hệ thống</p></div>
+<div class='controls-section'>
+<div class='search-box'><span class='search-icon'>🔍</span><input type='text' id='searchInput' placeholder='Tìm kiếm file firmware...'></div>
+<select class='sort-select' id='sortSelect'>
+<option value='date-desc'>Mới nhất trước</option>
+<option value='date-asc'>Cũ nhất trước</option>
+<option value='name-asc'>Tên A-Z</option>
+<option value='name-desc'>Tên Z-A</option>
+<option value='version-desc'>Phiên bản cao nhất</option>
+<option value='version-asc'>Phiên bản thấp nhất</option>
+</select>
+<div class='stats-badge'><span id='fileCount'>0</span> file</div>
+<div class='realtime-indicator' id='rtIndicator'><span class='realtime-dot'></span><span id='rtText'>Realtime</span></div>
+</div>
+<div class='container'>
+<div class='file-grid' id='fileGrid'>
+<div class='skeleton-card'><div class='skeleton-line'></div><div class='skeleton-line short'></div><div class='skeleton-line'></div></div>
+<div class='skeleton-card'><div class='skeleton-line'></div><div class='skeleton-line short'></div><div class='skeleton-line'></div></div>
+<div class='skeleton-card'><div class='skeleton-line'></div><div class='skeleton-line short'></div><div class='skeleton-line'></div></div>
+</div>
+</div>
+</div>
+<div class='toast' id='toast'><span class='toast-icon' id='toastIcon'>✨</span><div><p class='toast-title' id='toastTitle'></p><p class='toast-message' id='toastMessage'></p></div></div>
+<script>
+const SUPABASE_URL='https://kwotzsdlqhtailbaqdfq.supabase.co';
+const SUPABASE_KEY='sb_publishable_0uRaAaLQ9QWWHdTy5W31Zw_Lbek6Jr6';
+const supabaseClient=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+let allFiles=[],currentSort='date-desc',currentSearch='',firstLoad=true,toastTimer=null;
+
+function escapeHtml(t){
+  return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+function safeUrl(u){
+  return /^https?:\/\//i.test(u||'')?escapeHtml(u):'#';
+}
+function formatFileSize(b){
+  if(!b)return 'N/A';
+  if(b<1024)return b+' B';
+  if(b<1048576)return (b/1024).toFixed(2)+' KB';
+  return (b/1048576).toFixed(2)+' MB';
+}
+function formatDate(s){
+  const d=new Date(s),days=Math.floor((Date.now()-d)/86400000);
+  if(days<=0)return 'Hôm nay';
+  if(days===1)return 'Hôm qua';
+  if(days<7)return days+' ngày trước';
+  return d.toLocaleDateString('vi-VN',{day:'2-digit',month:'2-digit',year:'numeric'});
+}
+function showToast(title,msg,icon){
+  const t=document.getElementById('toast');
+  document.getElementById('toastIcon').textContent=icon||'✨';
+  document.getElementById('toastTitle').textContent=title;
+  document.getElementById('toastMessage').textContent=msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>t.classList.remove('show'),4000);
+}
+function renderFiles(files){
+  const grid=document.getElementById('fileGrid');
+  document.getElementById('fileCount').textContent=files.length;
+  if(files.length===0){
+    grid.innerHTML=`<div class='empty-state'><div class='empty-icon'>📦</div><h3 class='empty-title'>Không tìm thấy file nào</h3><p class='empty-text'>${currentSearch?'Thử tìm kiếm với từ khóa khác':'Chưa có file firmware nào được upload'}</p></div>`;
+    return;
+  }
+  grid.innerHTML=files.map(f=>{
+    const flag=f.flag||0;
+    let badge='⏸️ Chưa gửi',cls='status-pending',prog='';
+    if(flag===1){
+      badge='⏳ Đang tải...';cls='status-uploading';
+      prog="<div class='progress-bar'><div class='progress-fill'></div></div>";
+    }else if(flag===2){
+      badge='✅ Đã tải xong';cls='status-completed';
+    }
+    return `<div class='file-card'>
+<div class='file-card-header'><div class='file-icon'>📝</div><div><h3 class='file-name'>${escapeHtml(f.name)}</h3><p class='file-version'>v${escapeHtml(f.version)}</p></div></div>
+<span class='file-status-badge ${cls}'>${badge}</span>
+${prog}
+<div class='file-meta'>
+<div class='meta-item'><span class='meta-label'>Kích thước</span><span class='meta-value'>${formatFileSize(f.file_size)}</span></div>
+<div class='meta-item'><span class='meta-label'>Ngày tải</span><span class='meta-value'>${formatDate(f.created_at)}</span></div>
+</div>
+<a href='${safeUrl(f.file_url)}' target='_blank' rel='noopener' class='btn-download'>📥 Tải xuống</a>
+</div>`;
+  }).join('');
+}
+function sortFiles(files,type){
+  const s=[...files];
+  const nm=(a,b)=>String(a.name||'').localeCompare(String(b.name||''),'vi');
+  const vr=(a,b)=>String(a.version||'').localeCompare(String(b.version||''),undefined,{numeric:true});
+  const dt=(a,b)=>new Date(a.created_at)-new Date(b.created_at);
+  switch(type){
+    case 'date-desc':s.sort((a,b)=>dt(b,a));break;
+    case 'date-asc':s.sort(dt);break;
+    case 'name-asc':s.sort(nm);break;
+    case 'name-desc':s.sort((a,b)=>nm(b,a));break;
+    case 'version-desc':s.sort((a,b)=>vr(b,a));break;
+    case 'version-asc':s.sort(vr);break;
+  }
+  return s;
+}
+function filterAndRender(){
+  let list=allFiles;
+  if(currentSearch){
+    const q=currentSearch.toLowerCase();
+    list=list.filter(f=>String(f.name||'').toLowerCase().includes(q)||String(f.version||'').toLowerCase().includes(q));
+  }
+  renderFiles(sortFiles(list,currentSort));
+}
+async function fetchFiles(){
+  try{
+    const {data,error}=await supabaseClient.from('bin_files').select('*').order('created_at',{ascending:false});
+    if(error)throw error;
+    const prev=allFiles.length;
+    allFiles=(data||[]).filter(f=>!f.hidden);   // phase 9: hidden = kept only for restore
+    if(!firstLoad&&allFiles.length>prev){
+      showToast('File mới!','Có '+(allFiles.length-prev)+' file firmware mới được thêm vào','🎉');
+    }
+    firstLoad=false;
+    filterAndRender();
+  }catch(e){
+    console.error(e);
+    showToast('Lỗi','Không thể tải danh sách file: '+e.message,'❌');
+  }
+}
+function setupRealtime(){
+  const ind=document.getElementById('rtIndicator'),txt=document.getElementById('rtText');
+  supabaseClient.channel('bin_files_changes')
+    .on('postgres_changes',{event:'*',schema:'public',table:'bin_files'},()=>fetchFiles())
+    .subscribe(status=>{
+      const ok=status==='SUBSCRIBED';
+      ind.classList.toggle('off',!ok);
+      txt.textContent=ok?'Realtime':'Mất realtime';
+    });
+}
+document.getElementById('searchInput').addEventListener('input',e=>{currentSearch=e.target.value.trim();filterAndRender();});
+document.getElementById('sortSelect').addEventListener('change',e=>{currentSort=e.target.value;filterAndRender();});
+fetchFiles();
+setupRealtime();
+setInterval(fetchFiles,30000);
+</script>
+</body>
+</html>

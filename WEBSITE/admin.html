@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - ESP32 Manager</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .tabs {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+        .tab {
+            padding: 12px 24px;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 600;
+            color: #6b7280;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s;
+        }
+        .tab:hover {
+            color: #3b82f6;
+        }
+        .tab.active {
+            color: #3b82f6;
+            border-bottom-color: #3b82f6;
+        }
+        .tab-content {
+            display: none;
+        }
+        .tab-content.active {
+            display: block;
+        }
+        .admin-header {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .admin-header h1 {
+            color: #333;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        .admin-header p {
+            color: #666;
+            font-size: 14px;
+        }
+        body { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .ota-row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 16px 0; }
+        .ota-row select { flex: 1; min-width: 220px; padding: 10px; }
+        .ota-meter { width: 100%; height: 12px; background: #e5e7eb; border-radius: 4px; overflow: hidden; }
+        .ota-meter > div { width: 0; height: 100%; background: #16845b; transition: width .2s; }
+        .ota-detail { margin-top: 12px; color: #374151; }
+        .esp32-connection { margin-bottom: 18px; }
+        .esp32-connection input { flex: 1; min-width: 220px; padding: 10px; }
+    </style>
+</head>
+<body>
+    <div class="wrapper" style="max-width: 900px; margin: 40px auto;">
+        <div class="admin-header">
+            <h1>👨‍💼 Trang Quản Lý</h1>
+            <p>Upload firmware và quản lý file trong ESP32</p>
+        </div>
+
+        <div class="container">
+            <div class="ota-row esp32-connection">
+                <label for="esp32Host">Địa chỉ ESP32</label>
+                <input id="esp32Host" type="text" placeholder="esp32firmware.local hoặc địa chỉ IP">
+                <button type="button" onclick="setESP32Host()">Kết nối</button>
+                <span id="esp32ConnectionStatus" role="status"></span>
+            </div>
+            <div class="tabs">
+                <button class="tab active" onclick="switchTab('upload')">📤 Upload Firmware</button>
+                <button class="tab" onclick="switchTab('spiffs')">📁 Quản lý SPIFFS</button>
+                <button class="tab" onclick="switchTab('stm32')">Cập nhật STM32</button>
+            </div>
+
+            <!-- Tab Upload Firmware -->
+            <div id="upload-tab" class="tab-content active">
+                <h2>Upload Firmware (.bin)</h2>
+
+                <div class="form-group">
+                    <label>Chọn file Firmware (.bin):</label>
+                    <div class="file-upload-box">
+                        <input type="file" id="binFile" accept=".bin" onchange="updateFileName(this)">
+                        <div class="file-upload-text" id="fileLabelText">
+                            Kéo thả file vào đây hoặc <span>chọn file</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="ecuInput">ECU (phase 9):</label>
+                    <select id="ecuInput">
+                        <option value="0">Tự nhận từ tên file (ota_mcuN_vX.Y.Z.bin)</option>
+                        <option value="1">MCU1 – 2 BMP280 (lốp trước) + IR</option>
+                        <option value="2">MCU2 – INA219 (pin)</option>
+                        <option value="3">MCU3 – 2 BMP280 (lốp sau) + IR</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="versionInput">Phiên bản:</label>
+                    <input type="text" id="versionInput" placeholder="x.y.z – để trống: lấy từ tên file">
+                </div>
+                <p style="font-size: 13px; color: #6b7280;">Chỉ dùng file <b>ota_mcuN_vX.Y.Z.bin</b> do <code>make</code> của STM32 tạo.
+                   Xe sẽ tự báo "Có bản cập nhật" cho người dùng khi phiên bản cao hơn bản đang chạy.
+                   Bản cũ chỉ <b>ẩn</b>, không xóa (dùng để khôi phục).</p>
+
+                <button class="btn-submit" onclick="uploadFirmware()">Đẩy lên Supabase</button>
+                <p id="status"></p>
+
+                <hr style="margin: 30px 0; border: none; border-top: 1px solid #e5e7eb;">
+
+                <h3>Danh sách File trên hệ thống</h3>
+                <ul class="file-list" id="fileList">
+                    <li style="text-align: center; color: #6b7280; font-size: 14px;">Đang tải danh sách...</li>
+                </ul>
+            </div>
+
+            <!-- Tab STM32 Update -->
+            <div id="stm32-tab" class="tab-content">
+                <h2>Cập nhật firmware STM32</h2>
+                <div class="ota-row">
+                    <label for="stm32File">Firmware trên ESP32</label>
+                    <select id="stm32File" aria-label="Firmware trên ESP32"></select>
+                    <button type="button" onclick="loadSTM32Files()">Làm mới</button>
+                </div>
+                <div class="ota-row">
+                    <label for="stm32Ecu">ECU đích</label>
+                    <select id="stm32Ecu" aria-label="ECU đích">
+                        <option value="0">Tự động (theo header file OTA)</option>
+                        <option value="1">MCU1 (2 BMP280 + IR)</option>
+                        <option value="2">MCU2 (INA219)</option>
+                        <option value="3">MCU3 (2 BMP280 + IR)</option>
+                    </select>
+                </div>
+                <div id="stm32FileInfo" class="ota-detail"></div>
+                <div class="ota-detail">File phải là <b>ota_mcuN_vX.Y.Z.bin</b> tạo bởi <code>make</code> (header 1 KB + app). Xe phải ở trạng thái STOPPED.</div>
+                <button type="button" id="stm32Start" class="btn-submit" onclick="startSTM32Update()">Bắt đầu cập nhật</button>
+                <div class="ota-meter" role="progressbar" aria-label="Tiến độ cập nhật" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="stm32Progress"></div></div>
+                <div id="stm32Status" class="ota-detail" role="status">Chưa có cập nhật</div>
+                <div id="stm32Bytes" class="ota-detail">0 / 0 bytes</div>
+            </div>
+            <div id="spiffs-tab" class="tab-content">
+                <h2 style="text-align: center; margin-bottom: 20px;">📁 ESP32 SPIFFS File Manager</h2>
+
+                <div style="background: #e3f2fd; padding: 15px; border-radius: 8px; margin-bottom: 20px;">
+                    <h3 style="font-size: 16px; margin-bottom: 10px;">💾 Thông tin SPIFFS</h3>
+                    <div style="display: flex; justify-content: space-between; margin: 5px 0;">
+                        <span>Tổng dung lượng:</span>
+                        <strong id="totalSpace">-</strong>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin: 5px 0;">
+                        <span>Đã sử dụng:</span>
+                        <strong id="usedSpace">-</strong>
+                    </div>
+                    <div style="display: flex; justify-content: space-between; margin: 5px 0;">
+                        <span>Còn trống:</span>
+                        <strong id="freeSpace">-</strong>
+                    </div>
+                    <div style="width: 100%; height: 20px; background: #ddd; border-radius: 10px; overflow: hidden; margin-top: 10px;">
+                        <div id="progressBar" style="height: 100%; background: linear-gradient(90deg, #667eea, #764ba2); width: 0%; transition: width 0.3s;"></div>
+                    </div>
+                    <div style="text-align: center; margin-top: 5px; font-size: 12px;" id="usagePercent">0%</div>
+                </div>
+
+                <button class="btn-submit" onclick="loadSPIFFSFiles()" style="width: auto; margin-bottom: 15px;">🔄 Refresh</button>
+
+                <table style="width: 100%; border-collapse: collapse;">
+                    <thead>
+                        <tr style="background: #f5f5f5;">
+                            <th style="padding: 12px; text-align: left; font-weight: 600;">Tên file</th>
+                            <th style="padding: 12px; text-align: left; font-weight: 600;">Kích thước</th>
+                            <th style="padding: 12px; text-align: left; font-weight: 600;">Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody id="spiffsFileList">
+                        <tr><td colspan="3" style="text-align: center; padding: 20px; color: #666;">Đang tải...</td></tr>
+                    </tbody>
+                </table>
+
+                <div id="spiffsStatus" style="margin-top: 15px; padding: 12px; border-radius: 6px; text-align: center; display: none;"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="database.js"></script>
+    <script>
+        let ESP32_API_HOST = localStorage.getItem('esp32Host') || 'esp32firmware.local';
+        document.getElementById('esp32Host').value = ESP32_API_HOST;
+
+        async function setESP32Host() {
+            const host = document.getElementById('esp32Host').value.trim().replace(/^https?:\/\//, '').replace(/\/$/, '');
+            const connectionStatus = document.getElementById('esp32ConnectionStatus');
+            if (!/^[a-zA-Z0-9.:-]+$/.test(host)) {
+                connectionStatus.textContent = 'Địa chỉ ESP32 không hợp lệ';
+                return;
+            }
+            ESP32_API_HOST = host;
+            localStorage.setItem('esp32Host', host);
+            connectionStatus.textContent = 'Đang kiểm tra kết nối...';
+            try {
+                const response = await fetch(`http://${ESP32_API_HOST}/api/files/info`);
+                const data = await response.json();
+                if (!response.ok || !data.success) throw new Error(data.message || 'ESP32 không phản hồi');
+                connectionStatus.textContent = 'Đã kết nối ESP32';
+            } catch (error) {
+                connectionStatus.textContent = 'Không kết nối được ESP32: ' + error.message;
+            }
+            if (document.getElementById('spiffs-tab').classList.contains('active')) loadSPIFFSFiles();
+            if (document.getElementById('stm32-tab').classList.contains('active')) {
+                loadSTM32Files();
+                loadSTM32Status();
+            }
+        }
+
+        function switchTab(tabName) {
+            // Remove active class from all tabs
+            document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+
+            // Add active class to clicked tab
+            if (tabName === 'upload') {
+                document.querySelector('.tab:nth-child(1)').classList.add('active');
+                document.getElementById('upload-tab').classList.add('active');
+            } else if (tabName === 'spiffs') {
+                document.querySelector('.tab:nth-child(2)').classList.add('active');
+                document.getElementById('spiffs-tab').classList.add('active');
+                loadSPIFFSFiles();
+            } else if (tabName === 'stm32') {
+                document.querySelector('.tab:nth-child(3)').classList.add('active');
+                document.getElementById('stm32-tab').classList.add('active');
+                loadSTM32Files();
+                loadSTM32Status();
+            }
+        }
+
+        async function loadSTM32Files() {
+            const select = document.getElementById('stm32File');
+            try {
+                const response = await fetch(`http://${ESP32_API_HOST}/api/files/list`);
+                const data = await response.json();
+                if (!response.ok || !data.success) throw new Error(data.message || 'Cannot list files');
+                const selected = select.value;
+                select.replaceChildren();
+                data.files.filter(file => file.name.toLowerCase().endsWith('.bin')).forEach(file => {
+                    const option = new Option(file.name + ' (' + formatBytes(file.size) + ')', file.name);
+                    option.dataset.size = file.size;
+                    select.add(option);
+                });
+                if ([...select.options].some(option => option.value === selected)) select.value = selected;
+                updateSTM32FileInfo();
+            } catch (error) {
+                select.replaceChildren();
+                updateSTM32FileInfo();
+                document.getElementById('stm32Status').textContent = 'Không đọc được danh sách firmware: ' + error.message;
+            }
+        }
+
+        function updateSTM32FileInfo() {
+            const option = document.getElementById('stm32File').selectedOptions[0];
+            const info = document.getElementById('stm32FileInfo');
+            if (!option) {
+                info.textContent = 'Không có firmware .bin trong SPIFFS';
+                document.getElementById('stm32Start').disabled = true;
+                return;
+            }
+            document.getElementById('stm32Start').disabled = false;
+            const version = option.value.match(/firmware_v(.+)\.bin$/i);
+            info.textContent = (version ? 'Phiên bản: ' + version[1] + ' | ' : '') +
+                               'Kích thước: ' + formatBytes(Number(option.dataset.size));
+        }
+
+        document.getElementById('stm32File').addEventListener('change', updateSTM32FileInfo);
+
+        async function startSTM32Update() {
+            const file = document.getElementById('stm32File').value;
+            if (!file) return;
+            const button = document.getElementById('stm32Start');
+            button.disabled = true;
+            try {
+                const response = await fetch(`http://${ESP32_API_HOST}/api/stm32/update`, {
+                    method: 'POST', headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({file: file.startsWith('/') ? file : '/' + file,
+                                          ecu: Number(document.getElementById('stm32Ecu').value)})
+                });
+                const result = await response.json();
+                if (!response.ok || !result.success) throw new Error(result.message || 'Không thể bắt đầu');
+                await loadSTM32Status();
+            } catch (error) {
+                document.getElementById('stm32Status').textContent = error.message;
+                button.disabled = false;
+            }
+        }
+
+        async function loadSTM32Status() {
+            try {
+                const response = await fetch(`http://${ESP32_API_HOST}/api/stm32/status`);
+                if (!response.ok) throw new Error('ESP32 không phản hồi');
+                const state = await response.json();
+                const stage = {queued:'Đang chờ',checking:'Kiểm tra file',enter_boot:'Vào bootloader (UDS 10 02)',
+                    erasing:'Xóa Flash',writing:'Truyền firmware (UDS 36)',verifying:'ECU kiểm tra CRC',
+                    rebooting:'Khởi động app mới',complete:'Hoàn tất',failed:'Thất bại',idle:'Sẵn sàng'};
+                document.getElementById('stm32Status').textContent =
+                    (state.ecu ? 'MCU' + state.ecu + (state.version ? ' v' + state.version : '') + ' - ' : '') +
+                    (stage[state.stage] || state.stage) + ': ' + (state.message || '') +
+                    (state.nrc ? ' (NRC 0x' + state.nrc.toString(16).toUpperCase() + ')' : '');
+                document.getElementById('stm32Bytes').textContent =
+                    state.sent + ' / ' + state.total + ' bytes (' + state.percent + '%)';
+                document.getElementById('stm32Progress').style.width = state.percent + '%';
+                document.querySelector('.ota-meter').setAttribute('aria-valuenow', state.percent);
+                document.getElementById('stm32Start').disabled = state.busy || !document.getElementById('stm32File').value;
+            } catch (error) {
+                document.getElementById('stm32Status').textContent = error.message;
+            }
+        }
+
+        setInterval(() => {
+            if (document.getElementById('stm32-tab').classList.contains('active')) loadSTM32Status();
+        }, 1000);
+
+        // SPIFFS Management Functions
+        function formatBytes(bytes) {
+            if (bytes === 0) return '0 Bytes';
+            const k = 1024;
+            const sizes = ['Bytes', 'KB', 'MB', 'GB'];
+            const i = Math.floor(Math.log(bytes) / Math.log(k));
+            return Math.round(bytes / Math.pow(k, i) * 100) / 100 + ' ' + sizes[i];
+        }
+
+        function setSPIFFSStatus(message, type = 'info') {
+            const status = document.getElementById('spiffsStatus');
+            const colors = {
+                'info': '#d97706',
+                'success': '#16a34a',
+                'error': '#dc2626'
+            };
+            status.style.display = 'block';
+            status.style.background = type === 'success' ? '#d4edda' :
+                                     type === 'error' ? '#f8d7da' : '#fff3cd';
+            status.style.color = colors[type] || colors.info;
+            status.textContent = message;
+        }
+
+        async function loadSPIFFSInfo() {
+            try {
+                const response = await fetch(`http://${ESP32_API_HOST}/api/files/info`);
+                const data = await response.json();
+                if (!response.ok || !data.success) throw new Error(data.message || 'Không đọc được dung lượng SPIFFS');
+                document.getElementById('totalSpace').textContent = formatBytes(data.total_bytes);
+                document.getElementById('usedSpace').textContent = formatBytes(data.used_bytes);
+                document.getElementById('freeSpace').textContent = formatBytes(data.free_bytes);
+                document.getElementById('progressBar').style.width = data.usage_percent + '%';
+                document.getElementById('usagePercent').textContent = data.usage_percent + '%';
+            } catch (error) {
+                setSPIFFSStatus('Không đọc được dung lượng SPIFFS: ' + error.message, 'error');
+            }
+        }
+
+        async function loadSPIFFSFiles() {
+            const fileList = document.getElementById('spiffsFileList');
+            try {
+                const response = await fetch(`http://${ESP32_API_HOST}/api/files/list`);
+                const data = await response.json();
+                if (!response.ok || !data.success) throw new Error(data.message || 'Không đọc được danh sách SPIFFS');
+
+                if (data.success && data.files.length > 0) {
+                    fileList.innerHTML = '';
+                    data.files.forEach(file => {
+                        const tr = document.createElement('tr');
+                        tr.style.borderBottom = '1px solid #ddd';
+                        tr.innerHTML = `
+                            <td style="padding: 12px; font-weight: 500;">${file.name}</td>
+                            <td style="padding: 12px; color: #666;">${formatBytes(file.size)}</td>
+                            <td style="padding: 12px;">
+                                <button class="btn-download" onclick="downloadSPIFFSFile('${file.name}')" style="margin-right: 8px;">
+                                    ⬇️ Tải
+                                </button>
+                                <button class="btn-delete" onclick="deleteSPIFFSFile('${file.name}')">
+                                    🗑️ Xóa
+                                </button>
+                            </td>
+                        `;
+                        fileList.appendChild(tr);
+                    });
+                } else {
+                    fileList.innerHTML = '<tr><td colspan="3" style="text-align: center; padding: 20px; color: #666;">Không có file nào</td></tr>';
+                }
+
+                loadSPIFFSInfo();
+            } catch (error) {
+                fileList.innerHTML = '<tr><td colspan="3" style="text-align: center; padding: 20px; color: red;">Không tải được danh sách</td></tr>';
+                setSPIFFSStatus('Không kết nối được ESP32: ' + error.message, 'error');
+            }
+        }
+
+        function downloadSPIFFSFile(filename) {
+            window.open(`http://${ESP32_API_HOST}/api/files/get?name=${encodeURIComponent(filename)}`, '_blank');
+        }
+
+        async function deleteSPIFFSFile(filename) {
+            if (!confirm(`Bạn có chắc muốn xóa file "${filename}"?`)) {
+                return;
+            }
+
+            try {
+                const response = await fetch(
+                    `http://${ESP32_API_HOST}/api/files/delete?name=${encodeURIComponent(filename)}`,
+                    { method: 'DELETE' }
+                );
+                const result = await response.json();
+
+                if (result.success) {
+                    setSPIFFSStatus('✓ ' + result.message, 'success');
+                    loadSPIFFSFiles();
+                } else {
+                    setSPIFFSStatus('✗ ' + result.message, 'error');
+                }
+            } catch (error) {
+                setSPIFFSStatus('✗ Lỗi khi xóa file', 'error');
+                console.error(error);
+            }
+        }
+    </script>
+</body>
+</html>

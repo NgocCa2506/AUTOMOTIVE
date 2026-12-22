@@ -1,0 +1,44 @@
+== SENSOR TEST (host) ECU3 ==
+-- BMP280 driver
+  [PASS] init pulses BOTH CS first: no transfer while a device is still in I2C mode
+  [PASS] chip ID 0x58 (BMP280) and 0x60 (BME280) accepted
+  [PASS] ctrl_meas 0x2F (T x1, P x4, normal), config 0x48
+  [PASS] datasheet example: adc_T 519888 -> 25.08 C, adc_P 415148 -> 100653 Pa
+  [PASS] wire unplugged -> read fails, device not ready
+  [PASS] re-plugged -> re-init OK
+  [PASS] wrong chip ID 0x55 -> rejected
+  [PASS] no device (MISO = 0xFF) -> rejected
+-- IoHwAb IR debounce
+  [PASS] PB7 HIGH -> no obstacle
+  [PASS] LOW for 2 x 10 ms -> still 0 (debounce)
+  [PASS] LOW for 3 x 10 ms -> obstacle
+  [PASS] 1 ms glitch ignored
+-- SWC + RTE + Com frames
+  [PASS] DATA0 sent every 100 ms
+  [PASS] 0x1n0: temp 0x09CC (25.08 C) | pressure 100653 Pa BE | valid 1
+  [PASS] 0x1n1: BMP280 #2 valid
+  [PASS] 0x1nF: IR 1, DTC 0/0, version 1.4.2 from App Header, faults 0
+  [PASS] alive counter +1 per 100 ms
+-- sensor DTCs
+  [PASS] BMP280 #2 unplugged 200 ms -> valid 0, no DTC yet (debounce)
+  [PASS] after 300 ms -> DTC 0x912013 failed, fault bit 1
+  [PASS] status frame: 1 confirmed DTC, DTC active
+  [PASS] re-plugged -> re-init within 1 s, DTC passed but stays confirmed
+  [PASS] BMP280 #1 > 40 C -> over-temperature DTC 0x913098
+  [PASS] 39 C (between 38 and 40) -> still failed (hysteresis)
+  [PASS] 25 C -> passed, stays confirmed
+  [PASS] DID 0x0101 = same data as CAN
+-- low tire pressure DTC (phase 8)
+  [PASS] MCU1/3: 6 Dem events
+  [PASS] 96.4 kPa coming from 100.6 kPa -> no DTC (set threshold is 95.0)
+  [PASS] 94.6 kPa for 200 ms -> not yet (debounce)
+  [PASS] 94.6 kPa -> DTC 0x914216 on sensor #2 only
+  [PASS] status byte 6 = bit3 (low pressure #2), sensor still valid
+  [PASS] 96.4 kPa (95..97) -> still failed
+  [PASS] 98.1 kPa -> passed, stays confirmed, bit cleared
+  [PASS] sensor #1 low -> DTC 0x914116, bit2
+  [PASS] sensor #1 unplugged: no new low-pressure report (keeps state), comm DTC set
+  [PASS] re-plugged at 100.65 kPa -> both passed
+  [PASS] CAN bus-off -> DTC 0xC07388
+  [PASS] bus-off recovered -> passed
+SENSOR ECU3: 37 passed, 0 failed

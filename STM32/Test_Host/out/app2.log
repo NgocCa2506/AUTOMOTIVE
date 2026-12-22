@@ -1,0 +1,23 @@
+== APP SELF-TEST (host) ECU2 ==
+  ideal bus, all sensors                 : PASS  [8494 ms, 141 frames, 2 resets, 1 boot visit]
+  [PASS] self-test all steps (diag, boot, sensors, CAN, DTC)
+  again, DTC memory kept from last run   : PASS  [8494 ms, 141 frames, 2 resets, 1 boot visit]
+  [PASS] self-test repeatable (DTC area not virgin)
+  random bus, seed 1                     : PASS  [8515 ms, 143 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+  random bus, seed 2                     : PASS  [8495 ms, 141 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+  random bus, seed 3                     : PASS  [8504 ms, 141 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+  random bus, seed 4                     : PASS  [8494 ms, 141 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+  random bus, seed 5                     : PASS  [8514 ms, 141 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+  random bus, seed 6                     : PASS  [8534 ms, 143 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+-- missing sensor must be reported by the LED step number
+  INA219 missing                         : FAIL (step 19)  [6883 ms, 83 frames, 1 resets, 1 boot visit]
+  [PASS] INA219 missing -> step 19
+  INA219 bus 2.0 V (under-voltage DTC)   : PASS  [8494 ms, 151 frames, 2 resets, 1 boot visit]
+  [PASS] real sensor DTC present -> phase 5 steps still PASS
+APP ECU2: 10 passed, 0 failed

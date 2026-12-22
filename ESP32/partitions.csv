@@ -1,0 +1,8 @@
+# Name,   Type, SubType, Offset,  Size
+# Phase 9: the gateway does not update itself (no ota_1). SPIFFS 192 KB -> 2.06 MB for the
+# STM32 backups + updates (6 x ~46 KB) and the files of the web dashboard.
+# After changing the table the first boot formats SPIFFS (SPIFFS.begin(true)): old files are lost.
+nvs,      data, nvs,     0x9000,  0x5000
+phy_init, data, phy,     0xe000,  0x1000
+app0,     app,  factory, 0x10000, 0x1E0000
+spiffs,   data, spiffs,  0x1F0000,0x210000

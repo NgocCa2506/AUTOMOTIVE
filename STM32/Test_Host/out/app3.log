@@ -1,0 +1,25 @@
+== APP SELF-TEST (host) ECU3 ==
+  ideal bus, all sensors                 : PASS  [8524 ms, 181 frames, 2 resets, 1 boot visit]
+  [PASS] self-test all steps (diag, boot, sensors, CAN, DTC)
+  again, DTC memory kept from last run   : PASS  [8524 ms, 181 frames, 2 resets, 1 boot visit]
+  [PASS] self-test repeatable (DTC area not virgin)
+  random bus, seed 1                     : PASS  [8536 ms, 181 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+  random bus, seed 2                     : PASS  [8546 ms, 181 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+  random bus, seed 3                     : PASS  [8544 ms, 181 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+  random bus, seed 4                     : PASS  [8526 ms, 181 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+  random bus, seed 5                     : PASS  [8555 ms, 181 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+  random bus, seed 6                     : PASS  [8524 ms, 181 frames, 2 resets, 1 boot visit]
+  [PASS] self-test on random bus
+-- missing sensor must be reported by the LED step number
+  BMP280 #1 missing                      : FAIL (step 19)  [6883 ms, 100 frames, 1 resets, 1 boot visit]
+  [PASS] BMP280 #1 missing -> step 19
+  BMP280 #2 missing                      : FAIL (step 20)  [6893 ms, 104 frames, 1 resets, 1 boot visit]
+  [PASS] BMP280 #2 missing -> step 20
+  IR obstacle in front                   : PASS  [8524 ms, 181 frames, 2 resets, 1 boot visit]
+  [PASS] IR obstacle -> still PASS (IR value 0 or 1)
+APP ECU3: 11 passed, 0 failed
