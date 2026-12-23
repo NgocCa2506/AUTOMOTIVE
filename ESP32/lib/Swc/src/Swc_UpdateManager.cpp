@@ -75,7 +75,10 @@ void publish()
             ready = TRUE;
     Rte_VehicleDataType v;
     (void)Rte_Read_VehicleData_State(&v);
+    /* TAM THOI: bo qua dieu kien pin (valid + >= GW_UPD_MIN_BATTERY)
     boolean low = (v.battery.valid == FALSE || v.battery.percent < GW_UPD_MIN_BATTERY) ? TRUE : FALSE;
+    */
+    boolean low = FALSE;
     portENTER_CRITICAL(&um_lock);                    /* only the fields owned here (seq* by seqSet) */
     if (memcmp(eu, um_pub.ecu, sizeof(eu)) != 0 || ready != um_pub.anyReady || low != um_pub.blockedLowBattery) {
         memcpy(um_pub.ecu, eu, sizeof(eu));
